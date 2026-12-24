@@ -69,4 +69,6 @@ No underlying data, flight logs, model weights or third-party code are redistrib
 
 ## Publication
 
-Proposed repository name: **Multi-UAV-Datasets-Benchmarks**. This distribution is a repository-ready snapshot, not a claim that a public GitHub repository has already been created. After uploading its contents to the authors’ repository, insert the verified URL into the manuscript’s CatalogRepositoryURL definition.
+**Repository:** https://github.com/LanguageIntelligence/Multi-UAV-Datasets-Benchmarks
+
+After uploading its contents to the authors’ repository, insert the verified URL into the manuscript’s CatalogRepositoryURL definition.
