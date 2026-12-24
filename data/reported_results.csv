@@ -1,0 +1,8 @@
+﻿resource,citation_key,source_url,evaluation_setting,published_outcomes,interpretation
+SOAR,soar2024,https://arxiv.org/abs/2409.02738,Four UAVs; two simulated reconstruction scenes,Reconstruction F-score: 93.2% vs. 85.2% (Multi-EE) in Sydney; 90.1% vs. 87.9% in Pisa,"Same scene; reconstruction quality, not a field coverage rate."
+M3OT,m3ot2025,https://www.nature.com/articles/s41597-025-06204-0,ByteTrack; validation data from two UAVs,"HOTA: RGB 37.7%, 36.0%; infrared 34.9%, 43.5%",Modality and viewpoint affect tracking; not planning success.
+PAIR,taher2026,https://www.mdpi.com/2504-446x/10/1/58,Nine simulated navigation cases; nine UAVs,PSO and PAIR: 100% success; mean travel time 214.3 vs. 207.8 s,Same success denominator; times conditional on successes.
+MultiUAV-Plat,multiuavplat2026,https://doi.org/10.48550/arXiv.2606.31073,"75 sessions; 1,500 tasks",Agent4Drone: 57.9%; ReAct: 30.6% task pass rate,"Preprint; software task completion, not flight reliability."
+Inspection,zheng2026,https://link.springer.com/article/10.1007/s10791-026-10675-z,Reconstructed scheduling and controller benchmark,IPSO mean fitness 4.8% lower than PSO; dual-stream MAPPO success 89.3%±10.1%,Separate scheduling and controller metrics.
+CAS-MSRS,msrs2026,https://doi.org/10.1016/j.jag.2026.105387,Four real-world mapping datasets,Absolute pose error: 0.21–0.70 m,"Localization accuracy, not physical coverage."
+AirCopBench,aircop2026,https://doi.org/10.1609/aaai.v40i2.37126,40 multimodal language models,"Best model trailed human performance by 24.38%, as reported","Collaborative reasoning, not mission completion."

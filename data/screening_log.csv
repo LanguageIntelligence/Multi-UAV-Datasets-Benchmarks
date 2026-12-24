@@ -1,0 +1,11 @@
+﻿resource,source_year,data_or_project_url,documentation_url,decision,reason
+Urban benchmark for cooperative multi-UAV task planning,2026,https://doi.org/10.6084/m9.figshare.35289340.v1,https://benchmark-radar.org/records/datacite/10.6084/m9.figshare.35289340.v1/,pending,"DataCite-derived index describes scenarios, dated 14 Dec 2026; primary Figshare landing could not be retrieved."
+CoSwarm / BTS,unconfirmed,https://huggingface.co/datasets/liuzh594/CoSwarm,https://github.com/BUAA-LAINS-LAB/BTS,pending,Dataset and code pages visible; paper citation placeholder and primary publication/release year not established.
+AGI-Coop,2026,https://purr.purdue.edu/projects/cooperativepercep,https://arxiv.org/abs/2612.06581,pending,Preprint announces sample dataset; full release not established.
+AIRMOT,2025,,https://doi.org/10.1016/j.cja.2025.103558,pending,Paper reports air-to-air tracking dataset; usable public data URL not established.
+CARIC,2026,https://ntu-aris.github.io/caric,https://ieeexplore.ieee.org/abstract/document/11079769,excluded,"Final publication 2026, but challenge ran in 2023; new benchmark release within window not established."
+CoPerception-UAV,pre-2024,https://siheng-chen.github.io/dataset/coperception-uav/,,excluded,Older underlying resource; not recounted from later citations.
+UAVScenes,2025,https://github.com/sijieaaa/UAVScenes,,excluded,Single-platform semantic benchmark based on MARS-LVIG.
+S3E,2024,https://pengyu-team.github.io/S3E/,,excluded,Ground-only collaborative SLAM.
+PASTEL,2025,https://zenodo.org/records/14796964,,excluded,"Multiple LiDAR sensors on an aerial robot, not multi-agent."
+LS-MCPP,2024/2025,https://github.com/reso1/LS-MCPP,,excluded,Graph/grid multi-robot coverage; aerial mission/sensing model not established.

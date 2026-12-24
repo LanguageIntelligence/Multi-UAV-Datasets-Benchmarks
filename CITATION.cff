@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the associated review and original sources when reusing this catalog."
+title: "Multi-UAV Cooperative Coverage and Planning: Datasets and Benchmarks — Companion Catalog"
+type: dataset
+version: "1.0.0"
+date-released: 2026-12-24
+authors:
+  - family-names: Song
+    given-names: Yizhe
+  - family-names: Kong
+    given-names: Deshuo
+  - family-names: Fu
+    given-names: Dan
+  - family-names: Zhang
+    given-names: Cheng
+  - family-names: Yang
+    given-names: Yu
+  - family-names: Xu
+    given-names: Cheng
+  - family-names: Wang
+    given-names: Shilei

@@ -1,0 +1,117 @@
+﻿resource_or_paper,role,url,resource_access_evidence,note
+A01,primary reference,https://arxiv.org/abs/2409.02738,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+A01,code / executable scenarios,https://github.com/Robotics-STAR-Lab/SOAR,landing_retrieved,Planner and scenario examples; no separate sensor dataset counted.
+A01,project / catalog,https://sysu-star.github.io/SOAR,landing_retrieved,Planner and scenario examples; no separate sensor dataset counted.
+A02,primary reference,https://doi.org/10.5281/zenodo.16038089,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+A02,data / benchmark,https://zenodo.org/records/16038089,landing_retrieved,"ROI and planned waypoints, not measured trajectories."
+A03,primary reference,https://www.mdpi.com/2504-446x/9/8/530,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+A03,code / executable scenarios,https://github.com/YunzeSong/Multi-UAVs-Task-Allocation-Algorithms,publisher_documented,Paper explicitly names implementation; direct repository retrieval unsuccessful.
+A04,primary reference,https://research-information.bris.ac.uk/en/publications/sarenv-an-open-source-dataset-and-benchmark-tool-for-informed-wil/,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+A04,data / benchmark,https://data.bris.ac.uk/data/en_GB/dataset/2k50yyk57qlrj27r4abckbrsfr,landing_retrieved,"2026 archive, primary 2025 paper; archive indexed by university."
+A04,code / executable scenarios,https://github.com/namurproject/SAREnv,landing_retrieved,"2026 archive, primary 2025 paper; archive indexed by university."
+A04,project / catalog,https://research-information.bris.ac.uk/en/datasets/sarenv-v10/,landing_retrieved,"2026 archive, primary 2025 paper; archive indexed by university."
+A05,primary reference,https://www.mdpi.com/2504-446x/10/1/58,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+A05,data / benchmark,https://doi.org/10.6084/m9.figshare.30787730,publisher_documented,Publisher names Figshare DOI; direct landing retrieval unsuccessful; extra scripts on request.
+A06,primary reference,https://doi.org/10.48550/arXiv.2606.31073,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+A06,data / benchmark,https://github.com/zhangsheng93/MultiUAV-Plat,landing_retrieved,Preprint; benchmark via GitHub release assets.
+A06,code / executable scenarios,https://github.com/zhangsheng93/MultiUAV-Plat,landing_retrieved,Preprint; benchmark via GitHub release assets.
+A06,project / catalog,https://zhangsheng93.github.io/multiuavweb/,landing_retrieved,Preprint; benchmark via GitHub release assets.
+A07,primary reference,https://link.springer.com/article/10.1007/s10791-026-10675-z,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+A07,data / benchmark,https://github.com/Zhengzijie/POMDP-IPSO,landing_retrieved,"Public synthetic data and run results; operational coordinates, original simulator, checkpoints and field logs restricted."
+A07,code / executable scenarios,https://github.com/Zhengzijie/POMDP-IPSO,landing_retrieved,"Public synthetic data and run results; operational coordinates, original simulator, checkpoints and field logs restricted."
+A08,primary reference,https://doi.org/10.5281/zenodo.19737360,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+A08,data / benchmark,https://zenodo.org/records/19737360,landing_retrieved,"Simulated high-level coordination, not physical 500-UAV fleet."
+A09,primary reference,https://doi.org/10.5281/zenodo.20643214,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+A09,data / benchmark,https://zenodo.org/records/20643214,primary_record_indexed,2026 v1; twelve outdoor runs; source training images not redistributed; separate field extension; indexed Zenodo record lists files.
+B01,primary reference,https://papers.nips.cc/paper_files/paper/2024/hash/643ea9b3843bd8f525ad8801437a2022-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+B01,data / benchmark,https://huiyegit.github.io/UAV3D_Benchmark/,landing_retrieved,Project provides cloud-download links; archive contents not checked.
+B01,code / executable scenarios,https://github.com/huiyegit/UAV3D,landing_retrieved,Project provides cloud-download links; archive contents not checked.
+B01,project / catalog,https://huiyegit.github.io/UAV3D_Benchmark/,landing_retrieved,Project provides cloud-download links; archive contents not checked.
+B02,primary reference,https://doi.org/10.1145/3664647.3681151,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+B02,data / benchmark,https://github.com/fengtt42/U2UData,landing_retrieved,Data download instructions; predecessor of U2UData+.
+B02,code / executable scenarios,https://github.com/fengtt42/U2UData,landing_retrieved,Data download instructions; predecessor of U2UData+.
+B03,primary reference,https://www.nature.com/articles/s41597-025-06204-0,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+B03,data / benchmark,https://doi.org/10.6084/m9.figshare.28308887.v1,primary_record_indexed,NLM confirms Figshare deposit and license; direct DOI retrieval unsuccessful.
+B03,project / catalog,https://datasetcatalog.nlm.nih.gov/dataset?q=0001204085,primary_record_indexed,NLM confirms Figshare deposit and license; direct DOI retrieval unsuccessful.
+B04,primary reference,https://papers.neurips.cc/paper_files/paper/2025/hash/910ac01a3e5c5e7e67d64f23c0e1a740-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+B04,data / benchmark,https://github.com/AGC-Drive/AGC-Drive,landing_retrieved,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ."
+B04,code / executable scenarios,https://github.com/AGC-Drive/AGC-Drive,landing_retrieved,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ."
+B04,project / catalog,https://agc-drive.github.io/,landing_retrieved,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ."
+B05,primary reference,https://doi.org/10.1609/aaai.v40i3.37158,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+B05,data / benchmark,https://huggingface.co/datasets/fengtt42/U2UData-2,landing_retrieved,"2026 final paper, 2025 preprint; extends U2UData. Code link not separately verified."
+B05,project / catalog,https://fengtt42.github.io/U2UData-2/,landing_retrieved,"2026 final paper, 2025 preprint; extends U2UData. Code link not separately verified."
+B06,primary reference,https://arxiv.org/abs/2505.18727,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+B06,data / benchmark,https://huggingface.co/datasets/seanlxh123/FusionTrack,landing_retrieved,ECCV 2026; paper text via arXiv; count released annotated subset.
+B06,code / executable scenarios,https://github.com/acs-coder/FusionTrack,landing_retrieved,ECCV 2026; paper text via arXiv; count released annotated subset.
+B07,primary reference,https://doi.org/10.1609/aaai.v40i2.37126,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+B07,data / benchmark,https://huggingface.co/datasets/EasonFan/AirCopBench/tree/main,landing_retrieved,Repository lists June 2026 correction. VQA is not coverage.
+B07,code / executable scenarios,https://github.com/zhajirong/AirCopBench,landing_retrieved,Repository lists June 2026 correction. VQA is not coverage.
+B07,project / catalog,https://embodiedcity.github.io/AirCopBench/,landing_retrieved,Repository lists June 2026 correction. VQA is not coverage.
+B08,primary reference,https://openaccess.thecvf.com/content/CVPR2026/papers/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.pdf,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+B08,data / benchmark,https://github.com/VjiaLi/V2U4Real,landing_retrieved,README reports July 2026 links; archive completeness not tested.
+B08,code / executable scenarios,https://github.com/VjiaLi/V2U4Real,landing_retrieved,README reports July 2026 links; archive completeness not tested.
+B09,primary reference,https://dblp.org/rec/conf/aaai/WangCZZHYZHXW26,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+B09,data / benchmark,https://huggingface.co/datasets/wjh-svm/Griffin,landing_retrieved,2025 v1 deposit and 2026 final AAAI publication; heterogeneous setting.
+B09,code / executable scenarios,https://github.com/wang-jh18-SVM/Griffin,landing_retrieved,2025 v1 deposit and 2026 final AAAI publication; heterogeneous setting.
+C01,primary reference,https://doi.org/10.1038/s41597-025-04808-0,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+C01,data / benchmark,https://doi.org/10.6084/m9.figshare.28121846,landing_retrieved,Figshare landing resolves; prescribed formations and UWB measurements.
+C02,primary reference,https://doi.org/10.3390/drones9020080,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+C02,data / benchmark,https://zenodo.org/records/14701641,primary_record_indexed,Indexed Zenodo record describes collaborative forest mapping; direct retrieval limited.
+C03,primary reference,https://doi.org/10.1109/CNS66487.2025.11194990,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+C03,data / benchmark,https://zenodo.org/records/15336998,primary_record_indexed,Record indexed; direct open unsuccessful; network component only.
+C04,primary reference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13552925/,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+C04,data / benchmark,https://doi.org/10.25452/figshare.plus.28386041.v1,landing_retrieved,NLM indexes 2025 deposit; final article and devkit confirm link.
+C04,code / executable scenarios,https://github.com/decargroup/miluv,landing_retrieved,NLM indexes 2025 deposit; final article and devkit confirm link.
+C04,project / catalog,https://decargroup.github.io/miluv/,landing_retrieved,NLM indexes 2025 deposit; final article and devkit confirm link.
+C05,primary reference,https://doi.org/10.1016/j.jag.2026.105387,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+C05,data / benchmark,https://github.com/Truck-runmarathon/CAS_MSRS_Dataset,landing_retrieved,GitHub data landing links Baidu Netdisk; not algorithm code release.
+C06,primary reference,https://doi.org/10.48550/arXiv.2606.22756,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+C06,data / benchmark,https://huggingface.co/datasets/GeorgiaTech/HERCULES,landing_retrieved,Preprint; active mixed aerial-ground simulator and generated benchmark.
+C06,code / executable scenarios,https://github.com/lunarlab-gatech/HERCULES,landing_retrieved,Preprint; active mixed aerial-ground simulator and generated benchmark.
+C06,project / catalog,https://lunarlab-gatech.github.io/HERCULES-website,landing_retrieved,Preprint; active mixed aerial-ground simulator and generated benchmark.
+C07,primary reference,https://doi.org/10.5281/zenodo.19373220,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record."
+C07,data / benchmark,https://zenodo.org/records/19373220,landing_retrieved,Version 2 network traces; mission coupling needed.
+sun2026,literature reference,https://doi.org/10.7641/CTA.2024.40006,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+rahman2025,literature reference,https://doi.org/10.3390/drones9040263,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+li2026survey,literature reference,https://doi.org/10.3390/drones10010011,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+ghauri2024,literature reference,https://doi.org/10.3390/jsan13050047,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+alqefari2025,literature reference,https://doi.org/10.3390/drones9010075,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+zhang2026survey,literature reference,https://doi.org/10.1016/j.jiixd.2026.08.005,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+ejaz2026,literature reference,https://doi.org/10.1016/j.vehcom.2026.101043,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+guven2024,literature reference,https://doi.org/10.1016/j.adhoc.2024.103520,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+kumari2025,literature reference,https://doi.org/10.1016/j.adhoc.2025.103966,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+soar2024,literature reference,https://arxiv.org/abs/2409.02738,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+uav3d2024,literature reference,https://papers.nips.cc/paper_files/paper/2024/hash/643ea9b3843bd8f525ad8801437a2022-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+u2udata2024,literature reference,https://doi.org/10.1145/3664647.3681151,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+song2025alloc,literature reference,https://www.mdpi.com/2504-446x/9/8/530,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+sarenv2025paper,literature reference,https://research-information.bris.ac.uk/en/publications/sarenv-an-open-source-dataset-and-benchmark-tool-for-informed-wil/,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+m3ot2025,literature reference,https://www.nature.com/articles/s41597-025-06204-0,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+taher2026,literature reference,https://www.mdpi.com/2504-446x/10/1/58,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+u2uplus2026,literature reference,https://doi.org/10.1609/aaai.v40i3.37158,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+multiuavplat2026,literature reference,https://doi.org/10.48550/arXiv.2606.31073,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+miluvdata2025,literature reference,https://doi.org/10.25452/figshare.plus.28386041.v1,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+miluv2026,literature reference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13552925/,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+roi2025,literature reference,https://doi.org/10.5281/zenodo.16038089,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+sarenv2026,literature reference,https://doi.org/10.5523/bris.2k50yyk57qlrj27r4abckbrsfr,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+zheng2026,literature reference,https://link.springer.com/article/10.1007/s10791-026-10675-z,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+swarmsteward2026,literature reference,https://doi.org/10.5281/zenodo.19737360,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+salinas2025,literature reference,https://doi.org/10.1109/ICAR65334.2025.11338748,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+shang2025,literature reference,https://doi.org/10.1016/j.phycom.2025.102898,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+cao2025,literature reference,https://doi.org/10.1093/jcde/qwaf031,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+agc2025,literature reference,https://papers.neurips.cc/paper_files/paper/2025/hash/910ac01a3e5c5e7e67d64f23c0e1a740-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+fusiontrack2026,literature reference,https://arxiv.org/abs/2505.18727,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+aircop2026,literature reference,https://doi.org/10.1609/aaai.v40i2.37126,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+v2u2026,literature reference,https://openaccess.thecvf.com/content/CVPR2026/papers/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.pdf,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+uwbcluster2025,literature reference,https://doi.org/10.1038/s41597-025-04808-0,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+forestry2025,literature reference,https://doi.org/10.3390/drones9020080,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+forestrydata2025,literature reference,https://doi.org/10.5281/zenodo.14701641,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+uavids2025,literature reference,https://doi.org/10.1109/CNS66487.2025.11194990,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+msrs2026,literature reference,https://doi.org/10.1016/j.jag.2026.105387,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+hercules2026,literature reference,https://doi.org/10.48550/arXiv.2606.22756,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+herculesdata2026,literature reference,https://huggingface.co/datasets/GeorgiaTech/HERCULES,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+fanet2026,literature reference,https://doi.org/10.5281/zenodo.19373220,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+fanetpaper2026,literature reference,https://doi.org/10.5455/jjcit.71-1769200515,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+chen2025,literature reference,https://doi.org/10.1109/JSEN.2025.3580995,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+yuan2026,literature reference,https://doi.org/10.1016/j.ins.2026.123660,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+swarmfield2026,literature reference,https://doi.org/10.5281/zenodo.20643214,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.
+griffin2026,literature reference,https://dblp.org/rec/conf/aaai/WangCZZHYZHXW26,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.

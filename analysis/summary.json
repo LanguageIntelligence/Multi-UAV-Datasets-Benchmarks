@@ -1,0 +1,97 @@
+{
+  "cutoff": "2026-12-24",
+  "resources": 25,
+  "references": 44,
+  "link_associations": 116,
+  "unique_catalog_urls": 83,
+  "resources_by_year": {
+    "2024": 3,
+    "2025": 8,
+    "2026": 14
+  },
+  "resources_by_category": {
+    "A": 9,
+    "B": 9,
+    "C": 7
+  },
+  "year_category": {
+    "2024": {
+      "A": 1,
+      "B": 2,
+      "C": 0
+    },
+    "2025": {
+      "A": 3,
+      "B": 2,
+      "C": 3
+    },
+    "2026": {
+      "A": 5,
+      "B": 5,
+      "C": 4
+    }
+  },
+  "references_by_year": {
+    "2024": 5,
+    "2025": 17,
+    "2026": 22
+  },
+  "literature_roles": {
+    "method context": 7,
+    "related review": 7,
+    "resource evidence": 30
+  },
+  "publication_types": {
+    "conference paper": 11,
+    "dataset/repository": 8,
+    "journal article": 23,
+    "preprint": 2
+  },
+  "access_evidence": {
+    "landing_retrieved": 19,
+    "primary_record_indexed": 4,
+    "publisher_documented": 2
+  },
+  "partial_release_count": 1,
+  "resources_with_data_route": 23,
+  "resources_with_code_route": 14,
+  "resources_with_both_routes": 12,
+  "link_roles": {
+    "code / executable scenarios": 14,
+    "data / benchmark": 23,
+    "literature reference": 44,
+    "primary reference": 25,
+    "project / catalog": 10
+  },
+  "url_hosts": {
+    "agc-drive.github.io": 1,
+    "arxiv.org": 2,
+    "data.bris.ac.uk": 1,
+    "datasetcatalog.nlm.nih.gov": 1,
+    "dblp.org": 1,
+    "decargroup.github.io": 1,
+    "doi.org": 34,
+    "embodiedcity.github.io": 1,
+    "fengtt42.github.io": 1,
+    "github.com": 15,
+    "huggingface.co": 5,
+    "huiyegit.github.io": 1,
+    "link.springer.com": 1,
+    "lunarlab-gatech.github.io": 1,
+    "openaccess.thecvf.com": 1,
+    "papers.neurips.cc": 1,
+    "papers.nips.cc": 1,
+    "pmc.ncbi.nlm.nih.gov": 1,
+    "research-information.bris.ac.uk": 2,
+    "sysu-star.github.io": 1,
+    "www.mdpi.com": 2,
+    "www.nature.com": 1,
+    "zenodo.org": 6,
+    "zhangsheng93.github.io": 1
+  },
+  "screening_decisions": {
+    "excluded": 6,
+    "pending": 4
+  },
+  "reported_result_rows": 7
+}
