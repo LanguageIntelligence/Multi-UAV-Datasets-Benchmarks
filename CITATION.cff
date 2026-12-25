@@ -1,21 +1,43 @@
 cff-version: 1.2.0
-message: "Please cite the associated review and original sources when reusing this catalog."
-title: "Multi-UAV Cooperative Coverage and Planning: Datasets and Benchmarks — Companion Catalog"
+message: "Please cite the associated review and the original sources when reusing this catalog."
+title: "Evaluating Multi-UAV Cooperative Coverage and Planning Software: A Review of Datasets and Benchmarks — Companion Catalog"
 type: dataset
-version: "1.0.0"
-date-released: 2026-12-24
+version: "1.1.0"
+date-released: 2026-12-25
+repository-code: "https://github.com/LanguageIntelligence/Multi-UAV-Datasets-Benchmarks"
+url: "https://github.com/LanguageIntelligence/Multi-UAV-Datasets-Benchmarks"
+abstract: "Curated companion catalog for a review of multi-UAV cooperative coverage and planning software: 53 resources, 87 catalog source records, 75 current manuscript references, 33 normalized GitHub repositories, 200 original catalog URLs, 490 URL–owner–role associations and 22 original screening decisions."
+keywords:
+  - multi-UAV
+  - unmanned aerial vehicles
+  - coverage path planning
+  - datasets
+  - benchmarks
+  - cooperative perception
+  - evidence map
 authors:
   - family-names: Song
     given-names: Yizhe
+    affiliation: "Beijing Key Laboratory of Cultural Heritage Agent, Beijing Union University, Beijing, China"
   - family-names: Kong
     given-names: Deshuo
+    affiliation: "Beijing Key Laboratory of Cultural Heritage Agent, Beijing Union University, Beijing, China"
   - family-names: Fu
     given-names: Dan
+    affiliation: "Beijing Key Laboratory of Cultural Heritage Agent, Beijing Union University, Beijing, China"
   - family-names: Zhang
     given-names: Cheng
+    affiliation: "Beijing Key Laboratory of Cultural Heritage Agent, Beijing Union University, Beijing, China"
   - family-names: Yang
     given-names: Yu
+    affiliation: "Beijing Key Laboratory of Cultural Heritage Agent, Beijing Union University, Beijing, China"
   - family-names: Xu
     given-names: Cheng
+    affiliation: "Beijing Key Laboratory of Cultural Heritage Agent, Beijing Union University, Beijing, China"
+  - family-names: Yang
+    given-names: Tao
+    affiliation: "Beijing Institute of Technology, Beijing, China"
   - family-names: Wang
     given-names: Shilei
+    affiliation: "Beijing Key Laboratory of Cultural Heritage Agent, Beijing Union University, Beijing, China"
+    email: "shilei@buu.edu.cn"

@@ -1,0 +1,34 @@
+﻿repository,associated_resource_or_screening_ids,documented_roles,source_urls,metadata_status
+acs-coder/FusionTrack,B06,code / executable scenarios; code access,https://github.com/acs-coder/FusionTrack,not queried
+AGC-Drive/AGC-Drive,B04,code / executable scenarios; code access; data / benchmark; data / benchmark access,https://github.com/AGC-Drive/AGC-Drive,not queried
+amirhebeish/multi-uav-formation-flight,S21,candidate data/project; candidate documentation,https://github.com/amirhebeish/multi-uav-formation-flight,not queried
+btx0424/OmniDrones,E01; S16,candidate data/project; code access,https://github.com/btx0424/OmniDrones,not queried
+BUAA-LAINS-LAB/BTS,S02,candidate documentation,https://github.com/BUAA-LAINS-LAB/BTS,not queried
+CoreSenseEU/aerostack2,A11,project / companion source,https://github.com/CoreSenseEU/aerostack2,not queried
+CoreSenseEU/tb2_project,A11,code access,https://github.com/CoreSenseEU/tb2_project,not queried
+decargroup/miluv,C04,code / executable scenarios; code access,https://github.com/decargroup/miluv,not queried
+ErcanErkalkan/Simulation,C11,code access,https://github.com/ErcanErkalkan/Simulation/tree/v0.1.0,not queried
+fengtt42/U2UData,B02,code / executable scenarios; code access; data / benchmark; data / benchmark access,https://github.com/fengtt42/U2UData,not queried
+huiyegit/UAV3D,B01,code / executable scenarios; code access,https://github.com/huiyegit/UAV3D,not queried
+konskara/TerraPlan,A13,code access,https://github.com/konskara/TerraPlan,not queried
+lunarlab-gatech/HERCULES,C06,code / executable scenarios; code access,https://github.com/lunarlab-gatech/HERCULES,not queried
+merlresearch/ros2_caric,A15,code access,https://github.com/merlresearch/ros2_caric,not queried
+namurproject/SAREnv,A04,code / executable scenarios; code access,https://github.com/namurproject/SAREnv,not queried
+NKU-MobFly-Robotics/GVP-MREP,A12,code access,https://github.com/NKU-MobFly-Robotics/GVP-MREP,not queried
+ntnu-arl/aerial_gym_simulator,E03,code access,https://github.com/ntnu-arl/aerial_gym_simulator,not queried
+ntu-aris/caric_baseline,A14,code access,https://github.com/ntu-aris/caric_baseline,not queried
+reso1/LS-MCPP,S10,candidate data/project,https://github.com/reso1/LS-MCPP,not queried
+Robotics-STAR-Lab/SOAR,A01,code / executable scenarios; code access,https://github.com/Robotics-STAR-Lab/SOAR,not queried
+savvas-ap/mCPP-optimized-DARP,S22,candidate data/project; candidate documentation,https://github.com/savvas-ap/mCPP-optimized-DARP,not queried
+sijieaaa/UAVScenes,E08; S07; S14,candidate data/project; candidate documentation; code access; primary source,https://github.com/sijieaaa/UAVScenes,not queried
+SimoesDP/Unicamp-UAV-Dataset,E10,data / benchmark access,https://github.com/SimoesDP/Unicamp-UAV-Dataset,not queried
+Smarome/UCDNet,B10,code access; data / benchmark access,https://github.com/Smarome/UCDNet,not queried
+soc12/mUDAI,A10,code access,https://github.com/soc12/mUDAI,not queried
+tau-intelligence/MuJoCo-drones-gym,E02,code access; scale evidence,https://github.com/tau-intelligence/MuJoCo-drones-gym,not queried
+Truck-runmarathon/CAS_MSRS_Dataset,C05,data / benchmark; data / benchmark access,https://github.com/Truck-runmarathon/CAS_MSRS_Dataset,not queried
+VjiaLi/V2U4Real,B08,code / executable scenarios; code access; data / benchmark; data / benchmark access,https://github.com/VjiaLi/V2U4Real,not queried
+wang-jh18-SVM/Griffin,B09,code / executable scenarios; code access,https://github.com/wang-jh18-SVM/Griffin,not queried
+YunzeSong/Multi-UAVs-Task-Allocation-Algorithms,A03,code / executable scenarios; code access,https://github.com/YunzeSong/Multi-UAVs-Task-Allocation-Algorithms,not queried
+zhajirong/AirCopBench,B07,code / executable scenarios; code access,https://github.com/zhajirong/AirCopBench,not queried
+zhangsheng93/MultiUAV-Plat,A06,code / executable scenarios; code access; data / benchmark; data / benchmark access,https://github.com/zhangsheng93/MultiUAV-Plat,not queried
+Zhengzijie/POMDP-IPSO,A07,code / executable scenarios; code access; data / benchmark; data / benchmark access,https://github.com/Zhengzijie/POMDP-IPSO,not queried

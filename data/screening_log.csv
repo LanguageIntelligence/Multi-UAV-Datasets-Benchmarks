@@ -1,11 +1,23 @@
-﻿resource,source_year,data_or_project_url,documentation_url,decision,reason
-Urban benchmark for cooperative multi-UAV task planning,2026,https://doi.org/10.6084/m9.figshare.35289340.v1,https://benchmark-radar.org/records/datacite/10.6084/m9.figshare.35289340.v1/,pending,"DataCite-derived index describes scenarios, dated 14 Dec 2026; primary Figshare landing could not be retrieved."
-CoSwarm / BTS,unconfirmed,https://huggingface.co/datasets/liuzh594/CoSwarm,https://github.com/BUAA-LAINS-LAB/BTS,pending,Dataset and code pages visible; paper citation placeholder and primary publication/release year not established.
-AGI-Coop,2026,https://purr.purdue.edu/projects/cooperativepercep,https://arxiv.org/abs/2612.06581,pending,Preprint announces sample dataset; full release not established.
-AIRMOT,2025,,https://doi.org/10.1016/j.cja.2025.103558,pending,Paper reports air-to-air tracking dataset; usable public data URL not established.
-CARIC,2026,https://ntu-aris.github.io/caric,https://ieeexplore.ieee.org/abstract/document/11079769,excluded,"Final publication 2026, but challenge ran in 2023; new benchmark release within window not established."
-CoPerception-UAV,pre-2024,https://siheng-chen.github.io/dataset/coperception-uav/,,excluded,Older underlying resource; not recounted from later citations.
-UAVScenes,2025,https://github.com/sijieaaa/UAVScenes,,excluded,Single-platform semantic benchmark based on MARS-LVIG.
-S3E,2024,https://pengyu-team.github.io/S3E/,,excluded,Ground-only collaborative SLAM.
-PASTEL,2025,https://zenodo.org/records/14796964,,excluded,"Multiple LiDAR sensors on an aerial robot, not multi-agent."
-LS-MCPP,2024/2025,https://github.com/reso1/LS-MCPP,,excluded,Graph/grid multi-robot coverage; aerial mission/sensing model not established.
+﻿resource,source_year,data_or_project_url,documentation_url,decision,reason,screening_id,provenance
+Urban benchmark for cooperative multi-UAV task planning,2026,https://doi.org/10.6084/m9.figshare.35289340.v1,https://benchmark-radar.org/records/datacite/10.6084/m9.figshare.35289340.v1/,pending,"DataCite-derived index describes scenarios, dated 14 Dec 2026; primary Figshare landing could not be retrieved.",S01,Initial inventory
+CoSwarm / BTS,unconfirmed,https://huggingface.co/datasets/liuzh594/CoSwarm,https://github.com/BUAA-LAINS-LAB/BTS,pending,Dataset and code pages visible; paper citation placeholder and primary publication/release year not established.,S02,Initial inventory
+AGI-Coop,2026,https://purr.purdue.edu/projects/cooperativepercep,https://arxiv.org/abs/2612.06581,pending,Preprint announces sample dataset; full release not established.,S03,Initial inventory
+AIRMOT,2025,,https://doi.org/10.1016/j.cja.2025.103558,pending,Paper reports air-to-air tracking dataset; usable public data URL not established.,S04,Initial inventory
+CARIC,2026,https://ntu-aris.github.io/caric,https://ieeexplore.ieee.org/abstract/document/11079769,excluded,"Final publication 2026, but challenge ran in 2023; new benchmark release within window not established.",S05,Initial inventory
+CoPerception-UAV,pre-2024,https://siheng-chen.github.io/dataset/coperception-uav/,,excluded,Older underlying resource; not recounted from later citations.,S06,Initial inventory
+UAVScenes,2025,https://github.com/sijieaaa/UAVScenes,,excluded,Single-platform semantic benchmark based on MARS-LVIG.,S07,Initial inventory
+S3E,2024,https://pengyu-team.github.io/S3E/,,excluded,Ground-only collaborative SLAM.,S08,Initial inventory
+PASTEL,2025,https://zenodo.org/records/14796964,,excluded,"Multiple LiDAR sensors on an aerial robot, not multi-agent.",S09,Initial inventory
+LS-MCPP,2024/2025,https://github.com/reso1/LS-MCPP,,excluded,Graph/grid multi-robot coverage; aerial mission/sensing model not established.,S10,Initial inventory
+AGI-Coop,2026,https://purr.purdue.edu/projects/cooperativepercep,https://arxiv.org/abs/2612.06581,watchlist,"Preprint reports two UAVs and 54k synchronized frames, 3.6M boxes; sample advertised only; full data access unverified.",S11,Extension
+4D swarm trajectory prediction,2026,,https://arxiv.org/abs/2606.31197,watchlist,Six trajectory scenarios reported; repository or downloadable artifact not established.,S12,Extension
+CARIC original benchmark,2026,https://ntu-aris.github.io/caric,https://ieeexplore.ieee.org/abstract/document/11079769,legacy_context,"Original event 2023; 2026 lessons paper is recent but not a new benchmark. Count new ROS2 implementation and 2024 method, not original dataset.",S13,Extension
+UAVScenes,2025,https://github.com/sijieaaa/UAVScenes,https://github.com/sijieaaa/UAVScenes,adjacent_only,"Single-aircraft dataset included in E08 for transfer research, never counted as cooperative.",S14,Extension
+PASTEL,2025,https://zenodo.org/records/14796964,https://zenodo.org/records/14796964,adjacent_only,"Multiple LiDARs on one aircraft; E07, not a multi-UAV flight.",S15,Extension
+OmniDrones,2024,https://github.com/btx0424/OmniDrones,https://ieeexplore.ieee.org/document/10409589/,adjacent_only,"2024 journal article; initial release in 2023; software platform only, not new data.",S16,Extension
+Beyond Strong Baseline train/test,2025,https://zenodo.org/records/15853476,https://zenodo.org/records/16299533,merged_family,Joint train and test deposits are one curated benchmark family; no claim of new multi-agent trajectories.,S17,Extension
+FANET artifact plus companion simulation,2026,https://zenodo.org/records/20369732,https://zenodo.org/records/19999071,merged_family,Same contributor and closely related scopes; grouped into one entry until independence established.,S18,Extension
+msuav500k deposits,2025,https://zenodo.org/records/16743975,https://zenodo.org/records/19677071,merged_family,Dataset and documentation counted once; source imagery may overlap other collections.,S19,Extension
+GrapeSLAM versions,2025,https://zenodo.org/records/14979685,https://zenodo.org/records/14658376,merged_family,"Use v2, do not count previous v1 as separate dataset.",S20,Extension
+Multi-UAV formation flight coursework,2026,https://github.com/amirhebeish/multi-uav-formation-flight,https://github.com/amirhebeish/multi-uav-formation-flight,excluded,Coursework repository not yet a published research benchmark; excluded from catalog count.,S21,Extension
+MCPP optimized DARP,pre-2024,https://github.com/savvas-ap/mCPP-optimized-DARP,https://github.com/savvas-ap/mCPP-optimized-DARP,excluded,Older original software; do not count solely due to later citations.,S22,Extension
