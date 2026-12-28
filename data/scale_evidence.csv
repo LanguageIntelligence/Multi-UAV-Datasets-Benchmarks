@@ -1,0 +1,36 @@
+resource_id,quantity,value,unit,scope,source_key,source_url,manuscript_reference_number,citation_status
+A10,archive_size,5.6,GB,mUDAI dataset v1 compressed archive,mudai_data2024,https://zenodo.org/records/13866483,23,cited
+A10,experiment_sites,2,sites,Small and large field experimental sites,mudai_data2024,https://zenodo.org/records/13866483,23,cited
+A11,fleet_size,3,UAVs,Real inspection testbed,coresense2026,https://zenodo.org/records/23243295,28,cited
+A11,archive_size,478,MB,Total three listed archive files,coresense2026,https://zenodo.org/records/23243295,28,cited
+A11,archive_count,3,files,Nominal and failure ROSbag archives,coresense2026,https://zenodo.org/records/23243295,28,cited
+A15,scenario_count,2,scenarios,Inspection evaluation described by MERL,ros2caric2026,https://shadow.merl.com/research/downloads/ros2_caric,26,cited
+C08,fleet_size,9,UAVs,Real forest deployment,poc2_2026,https://zenodo.org/records/20378479,62,cited
+C08,archive_size,21.8,GB,Listed dataset archive total,poc2_2026,https://zenodo.org/records/20378479,62,cited
+C09,fleet_size,3,UAVs,Indoor F450 measurements,uvdar2024,https://zenodo.org/records/13768604,61,cited
+C11,archive_size,120.8,kB,"FANET simulation artifact ZIP, not all related files",fanetartifact2026,https://zenodo.org/records/20369732,70,cited
+D01,instance_count,90,instances,Vessel-drone collaborative routing benchmark,mvdrp2026,https://zenodo.org/records/22784576,72,cited
+D01,coordinate_count,174,turbines,"Source offshore wind farm coordinates, not each instance size",mvdrp2026,https://zenodo.org/records/22784576,72,cited
+D02,archive_size,15.9,kB,MDRP.rar archive,mdrpp2026,https://data.mendeley.com/datasets/ygxgwrfmvp/1,73,cited
+D03,archive_size,53.6,kB,Small-instance archive,pickup2026,https://data.mendeley.com/datasets/2przkb88h2/1,74,cited
+D03,archive_size,444,kB,Large-instance archive,pickup2026,https://data.mendeley.com/datasets/2przkb88h2/1,74,cited
+E01,model_count,4,drone models,Published platform capability,omnidrones2024,https://ieeexplore.ieee.org/document/10409589/,75,cited
+E01,sensor_type_count,5,sensor modalities,Published platform capability,omnidrones2024,https://ieeexplore.ieee.org/document/10409589/,75,cited
+E02,task_environment_count,7,environments,Repository describes seven task environments,mujocodrones2026,https://github.com/tau-intelligence/MuJoCo-drones-gym,76,cited
+E04,task_count,600,tasks,"Individual-UAV rescue tasks, paper-reported",esarbench2026,https://arxiv.org/abs/2605.01371,78,cited
+E04,environment_count,4,environments,GIS-derived simulation worlds,esarbench2026,https://arxiv.org/abs/2605.01371,78,cited
+E05,site_count,3,sites,Single aircraft multi-session surveys,osprey2024,https://dynamic.robots.ox.ac.uk/datasets/oxford-osprey/,79,cited
+E05,survey_area,2528,m²,"Sum reported by project, not comparative coverage ratio",osprey2024,https://dynamic.robots.ox.ac.uk/datasets/oxford-osprey/,79,cited
+E06,video_count,24,videos,Individual RGB flights,grapeslam2025,https://zenodo.org/records/14979685,,catalog only
+E06,archive_size,40.4,GB,Listed v2 files,grapeslam2025,https://zenodo.org/records/14979685,,catalog only
+E07,sensor_type_count,3,LiDAR types,Three sensors on one robot,pastel2025,https://zenodo.org/records/14796964,80,cited
+E09,image_count,1988,images,NLM-indexed AIResQ benchmark,airesq2025,https://datasetcatalog.nlm.nih.gov/dataset?q=0001989943,,catalog only
+E10,image_count,6500,images,Dataset images; paper reported,unicamp2026,https://www.sciencedirect.com/science/article/pii/S0924271625004149,,catalog only
+E10,labelled_image_count,6000,images,Images containing labeled people,unicamp2026,https://www.sciencedirect.com/science/article/pii/S0924271625004149,,catalog only
+E11,flight_count,240,flights,Sequential fixed-wing telemetry runs,idf2025,https://zenodo.org/records/16992976,81,cited
+E11,circuit_count,2,circuits,Outdoor circuit types,idf2025,https://zenodo.org/records/16992976,81,cited
+E12,image_count,598300,images,Curated image count; may share original sources,msuav2025,https://zenodo.org/records/16743975,,catalog only
+E12,archive_size,185,GB,"Processed data size, not ZIP size",msuav2025,https://zenodo.org/records/16743975,,catalog only
+E13,source_training_videos,200,videos,Publicly released source videos curated for training,bsbtrain2025,https://zenodo.org/records/15853476,,catalog only
+C10,archive_size,18.6,GB,Listed multi-part network simulation files,fanghets2024,https://zenodo.org/records/13692267,69,cited
+E10,annotation_count,58555,instances,Manually labeled human instances,unicamp2026,https://www.sciencedirect.com/science/article/pii/S0924271625004149,,catalog only

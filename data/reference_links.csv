@@ -1,0 +1,27 @@
+reference_number,citation_key,url,role,catalog_record
+1,lanca2026search,https://doi.org/10.1109/TRO.2025.3645884,primary publication or source,no
+2,calvo2025dynamic,https://doi.org/10.1109/TRO.2025.3626651,primary publication or source,no
+3,bi2026urge,https://doi.org/10.1109/TRO.2026.3714659,primary publication or source,no
+4,abideen2026mrta,https://doi.org/10.1016/j.cosrev.2026.100968,primary publication or source,no
+6,du2025swarm,https://doi.org/10.1109/TITS.2025.3569500,primary publication or source,no
+7,yanmaz2024dynamic,https://doi.org/10.1109/TVT.2024.3363840,primary publication or source,no
+8,racer2023,https://doi.org/10.1109/TRO.2023.3236945,primary publication or source,no
+15,iqbal2025erx,https://doi.org/10.1088/2631-8695/ae223c,primary publication or source,no
+16,ishak2026erx,https://doi.org/10.1088/2631-8695/ae94ed,primary publication or source,no
+17,hu2026erx,https://doi.org/10.1088/2631-8695/ae305b,primary publication or source,no
+18,szczepanski2026erx,https://doi.org/10.1088/2631-8695/ae73e7,primary publication or source,no
+19,jia2026erx,https://doi.org/10.1088/2631-8695/ae4dab,primary publication or source,no
+20,zhai2026erx,https://doi.org/10.1088/2631-8695/ae638d,primary publication or source,no
+21,li2026erx,https://doi.org/10.1088/2631-8695/ae641a,primary publication or source,no
+25,caricbaseline2024,https://doi.org/10.1109/ICCA62789.2024.10591842,primary publication or source,yes
+26,ros2caric2026,https://shadow.merl.com/publications/docs/TR2026-101.pdf,primary publication or source,yes
+27,caricreview2026,https://doi.org/10.1109/MRA.2025.3584341,primary publication or source,yes
+30,soar2024,https://doi.org/10.1109/IROS58592.2024.10801474,primary publication or source,yes
+31,datsko2024energy,https://doi.org/10.1109/LRA.2024.3358581,primary publication or source,no
+42,terraplan2025,https://doi.org/10.1109/MED64031.2025.11073484,primary publication or source,yes
+45,cao2026graph,https://doi.org/10.1109/LRA.2026.3665069,primary publication or source,no
+51,luo2026reconfig,https://doi.org/10.1109/LRA.2025.3641039,primary publication or source,no
+56,fusiontrack2026,https://doi.org/10.48550/arXiv.2505.18727,author preprint DOI,yes
+58,v2u2026,https://doi.org/10.48550/arXiv.2603.25275,author preprint DOI,yes
+77,aerialgym2025,https://doi.org/10.1109/LRA.2025.3548507,primary publication or source,yes
+79,osprey2024,https://doi.org/10.1109/TFR.2024.3432031,primary publication or source,yes

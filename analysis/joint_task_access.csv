@@ -1,0 +1,6 @@
+direct_task_category,resource_ids,total,data_without_code,code_without_data,both,neither_route,source_keys
+Direct coverage; not direct adaptation,A01;A02;A04;A10;A12;A13;A14,7,1,4,2,0,soar2024;roi2025;sarenv2025paper;sarenv2026;mudai_data2024;mudai_paper2026;gvpmrep2024;terraplan2025;caricbaseline2024
+Direct adaptation; not direct coverage,A03;A05;A06,3,1,1,1,0,song2025alloc;taher2026;multiuavplat2026
+Both direct tasks,A11;A15,2,0,1,1,0,coresense2026;ros2caric2026
+Neither direct code established,A07;A08;A09;A16,4,3,0,1,0,zheng2026;swarmsteward2026;swarmfield2026;pantheon2025
+Total,,16,5,6,5,0,

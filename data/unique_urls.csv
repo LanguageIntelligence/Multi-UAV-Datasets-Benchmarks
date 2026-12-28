@@ -1,0 +1,201 @@
+url,domain,associations,owners,roles
+https://4amgodvzx.github.io/ESAR.github.io,4amgodvzx.github.io,2,E04,data / benchmark access;project / companion source
+https://agc-drive.github.io/,agc-drive.github.io,2,B04,project / catalog;project / companion source
+https://arxiv.org/abs/2403.01225,arxiv.org,2,A14;caricbaseline2024,literature / dataset record;primary source
+https://arxiv.org/abs/2408.05808,arxiv.org,2,A12;gvpmrep2024,literature / dataset record;primary source
+https://arxiv.org/abs/2409.02738,arxiv.org,5,A01;soar2024,literature / dataset record;literature reference;primary reference;primary source;reported outcome
+https://arxiv.org/abs/2503.01471,arxiv.org,2,E03;aerialgym2025,literature / dataset record;primary source
+https://arxiv.org/abs/2505.18727,arxiv.org,4,B06;fusiontrack2026,literature / dataset record;literature reference;primary reference;primary source
+https://arxiv.org/abs/2507.17519,arxiv.org,2,A13;terraplan2025,literature / dataset record;primary source
+https://arxiv.org/abs/2605.01371,arxiv.org,3,E04;esarbench2026,literature / dataset record;primary source;scale evidence
+https://arxiv.org/abs/2606.08039,arxiv.org,2,E02;mujocodrones2026,literature / dataset record;primary source
+https://arxiv.org/abs/2606.31197,arxiv.org,2,S12;swarm4d2026,candidate documentation;literature / dataset record
+https://arxiv.org/abs/2612.06581,arxiv.org,3,S03;S11;agicoop2026,candidate documentation;literature / dataset record
+https://benchmark-radar.org/records/datacite/10.6084/m9.figshare.35289340.v1/,benchmark-radar.org,1,S01,candidate documentation
+https://data.bris.ac.uk/data/en_GB/dataset/2k50yyk57qlrj27r4abckbrsfr,data.bris.ac.uk,2,A04,data / benchmark;data / benchmark access
+https://data.mendeley.com/datasets/2przkb88h2/1,data.mendeley.com,4,D03;pickup2026,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://data.mendeley.com/datasets/ygxgwrfmvp/1,data.mendeley.com,4,D02;mdrpp2026,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://datasetcatalog.nlm.nih.gov/dataset?q=0001204085,datasetcatalog.nlm.nih.gov,2,B03,project / catalog;project / companion source
+https://datasetcatalog.nlm.nih.gov/dataset?q=0001989943,datasetcatalog.nlm.nih.gov,3,E09;airesq2025,literature / dataset record;primary source;scale evidence
+https://dblp.org/rec/conf/aaai/WangCZZHYZHXW26,dblp.org,4,B09;griffin2026,literature / dataset record;literature reference;primary reference;primary source
+https://decargroup.github.io/miluv/,decargroup.github.io,2,C04,project / catalog;project / companion source
+https://doi.org/10.1002/rob.22342,doi.org,2,replanning2024,DOI identifier;literature / dataset record
+https://doi.org/10.1007/s00500-025-11020-0,doi.org,1,acopriority2026,DOI identifier
+https://doi.org/10.1007/s10791-026-10675-z,doi.org,1,zheng2026,DOI identifier
+https://doi.org/10.1016/j.adhoc.2024.103520,doi.org,3,guven2024,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.1016/j.adhoc.2025.103966,doi.org,3,kumari2025,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.1016/j.cja.2025.103558,doi.org,1,S04,candidate documentation
+https://doi.org/10.1016/j.cor.2024.106822,doi.org,2,windcpp2025,DOI identifier;literature / dataset record
+https://doi.org/10.1016/j.ins.2026.123660,doi.org,3,yuan2026,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.1016/j.isprsjprs.2025.10.026,doi.org,3,E10;unicamp2026,DOI identifier;literature / dataset record;primary source
+https://doi.org/10.1016/j.jag.2026.105387,doi.org,6,C05;msrs2026,DOI identifier;literature / dataset record;literature reference;primary reference;primary source;reported outcome
+https://doi.org/10.1016/j.jiixd.2026.08.005,doi.org,3,zhang2026survey,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.1016/j.neucom.2024.127904,doi.org,2,fdsac2024,DOI identifier;literature / dataset record
+https://doi.org/10.1016/j.phycom.2025.102898,doi.org,3,shang2025,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.1016/j.robot.2025.105297,doi.org,3,A10;mudai_paper2026,DOI identifier;literature / dataset record;project / companion source
+https://doi.org/10.1016/j.vehcom.2026.101043,doi.org,3,ejaz2026,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.1038/s41597-025-04808-0,doi.org,5,C01;uwbcluster2025,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.1038/s41597-025-06204-0,doi.org,1,m3ot2025,DOI identifier
+https://doi.org/10.1093/jcde/qwaf031,doi.org,3,cao2025,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.1109/CNS66487.2025.11194990,doi.org,5,C03;uavids2025,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.1109/ICAR65334.2025.11338748,doi.org,3,salinas2025,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.1109/ICCA69928.2026.11618062,doi.org,1,d2cp2026,DOI identifier
+https://doi.org/10.1109/IROS58592.2024.10801613,doi.org,2,A12;gvpmrep2024,DOI identifier;project / companion source
+https://doi.org/10.1109/JSEN.2025.3580995,doi.org,3,chen2025,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.1109/LRA.2024.3356168,doi.org,1,omnidrones2024,DOI identifier
+https://doi.org/10.1109/TGRS.2024.3517594,doi.org,1,ucdnet2024,DOI identifier
+https://doi.org/10.1145/3664647.3681151,doi.org,5,B02;u2udata2024,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.1177/02783649251405898,doi.org,1,miluv2026,DOI identifier
+https://doi.org/10.1609/aaai.v40i12.37951,doi.org,1,griffin2026,DOI identifier
+https://doi.org/10.1609/aaai.v40i2.37126,doi.org,6,B07;aircop2026,DOI identifier;literature / dataset record;literature reference;primary reference;primary source;reported outcome
+https://doi.org/10.1609/aaai.v40i3.37158,doi.org,5,B05;u2uplus2026,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.17632/2przkb88h2.1,doi.org,1,pickup2026,DOI identifier
+https://doi.org/10.17632/ygxgwrfmvp.1,doi.org,1,mdrpp2026,DOI identifier
+https://doi.org/10.25452/figshare.plus.28386041.v1,doi.org,5,C04;miluvdata2025,DOI identifier;data / benchmark;data / benchmark access;literature / dataset record;literature reference
+https://doi.org/10.3390/app14177844,doi.org,1,voronoiattention2024,DOI identifier
+https://doi.org/10.3390/app152011211,doi.org,1,dqncoverage2025,DOI identifier
+https://doi.org/10.3390/app16126086,doi.org,1,rescuemappo2026,DOI identifier
+https://doi.org/10.3390/drones10010011,doi.org,3,li2026survey,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.3390/drones10010058,doi.org,1,taher2026,DOI identifier
+https://doi.org/10.3390/drones9010075,doi.org,3,alqefari2025,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.3390/drones9020080,doi.org,5,C02;forestry2025,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.3390/drones9040263,doi.org,3,rahman2025,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.3390/drones9080530,doi.org,1,song2025alloc,DOI identifier
+https://doi.org/10.3390/drones9090628,doi.org,1,sarenv2025paper,DOI identifier
+https://doi.org/10.3390/jsan13050047,doi.org,3,ghauri2024,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.48550/arXiv.2403.01225,doi.org,1,caricbaseline2024,DOI identifier
+https://doi.org/10.48550/arXiv.2503.01471,doi.org,1,aerialgym2025,DOI identifier
+https://doi.org/10.48550/arXiv.2507.17519,doi.org,1,terraplan2025,DOI identifier
+https://doi.org/10.48550/arXiv.2605.01371,doi.org,1,esarbench2026,DOI identifier
+https://doi.org/10.48550/arXiv.2606.08039,doi.org,1,mujocodrones2026,DOI identifier
+https://doi.org/10.48550/arXiv.2606.22756,doi.org,5,C06;hercules2026,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.48550/arXiv.2606.31073,doi.org,6,A06;multiuavplat2026,DOI identifier;literature / dataset record;literature reference;primary reference;primary source;reported outcome
+https://doi.org/10.48550/arXiv.2606.31197,doi.org,1,swarm4d2026,DOI identifier
+https://doi.org/10.48550/arXiv.2612.06581,doi.org,1,agicoop2026,DOI identifier
+https://doi.org/10.52202/079017-1760,doi.org,1,uav3d2024,DOI identifier
+https://doi.org/10.52202/085713-3358,doi.org,1,agc2025,DOI identifier
+https://doi.org/10.5281/zenodo.13692267,doi.org,1,fanghets2024,DOI identifier
+https://doi.org/10.5281/zenodo.13768604,doi.org,1,uvdar2024,DOI identifier
+https://doi.org/10.5281/zenodo.13866483,doi.org,1,mudai_data2024,DOI identifier
+https://doi.org/10.5281/zenodo.14701641,doi.org,3,forestrydata2025,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.5281/zenodo.14796964,doi.org,1,pastel2025,DOI identifier
+https://doi.org/10.5281/zenodo.14979685,doi.org,1,grapeslam2025,DOI identifier
+https://doi.org/10.5281/zenodo.15853476,doi.org,1,bsbtrain2025,DOI identifier
+https://doi.org/10.5281/zenodo.16038089,doi.org,5,A02;roi2025,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.5281/zenodo.16299533,doi.org,1,bsbtest2025,DOI identifier
+https://doi.org/10.5281/zenodo.16743975,doi.org,1,msuav2025,DOI identifier
+https://doi.org/10.5281/zenodo.16992976,doi.org,1,idf2025,DOI identifier
+https://doi.org/10.5281/zenodo.17405074,doi.org,2,E09;airesq2025,DOI identifier;data / benchmark access
+https://doi.org/10.5281/zenodo.17903051,doi.org,1,pantheon2025,DOI identifier
+https://doi.org/10.5281/zenodo.19373220,doi.org,5,C07;fanet2026,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.5281/zenodo.19677071,doi.org,1,msuavpaper2025,DOI identifier
+https://doi.org/10.5281/zenodo.19737360,doi.org,5,A08;swarmsteward2026,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.5281/zenodo.19999071,doi.org,1,fanetsim2026,DOI identifier
+https://doi.org/10.5281/zenodo.20369732,doi.org,1,fanetartifact2026,DOI identifier
+https://doi.org/10.5281/zenodo.20378479,doi.org,1,poc2_2026,DOI identifier
+https://doi.org/10.5281/zenodo.20643214,doi.org,5,A09;swarmfield2026,DOI identifier;literature / dataset record;literature reference;primary reference;primary source
+https://doi.org/10.5281/zenodo.22784576,doi.org,1,mvdrp2026,DOI identifier
+https://doi.org/10.5281/zenodo.23243295,doi.org,1,coresense2026,DOI identifier
+https://doi.org/10.5455/jjcit.71-1769200515,doi.org,3,fanetpaper2026,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.5523/bris.2k50yyk57qlrj27r4abckbrsfr,doi.org,3,sarenv2026,DOI identifier;literature / dataset record;literature reference
+https://doi.org/10.6084/m9.figshare.28121846,doi.org,2,C01,data / benchmark;data / benchmark access
+https://doi.org/10.6084/m9.figshare.28308887.v1,doi.org,2,B03,data / benchmark;data / benchmark access
+https://doi.org/10.6084/m9.figshare.30787730,doi.org,2,A05,data / benchmark;data / benchmark access
+https://doi.org/10.6084/m9.figshare.35289340.v1,doi.org,1,S01,candidate data/project
+https://doi.org/10.7641/CTA.2024.40006,doi.org,3,sun2026,DOI identifier;literature / dataset record;literature reference
+https://dynamic.robots.ox.ac.uk/datasets/oxford-osprey/,dynamic.robots.ox.ac.uk,4,E05;osprey2024,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://embodiedcity.github.io/AirCopBench/,embodiedcity.github.io,2,B07,project / catalog;project / companion source
+https://fengtt42.github.io/U2UData-2/,fengtt42.github.io,2,B05,project / catalog;project / companion source
+https://github.com/AGC-Drive/AGC-Drive,github.com,4,B04,code / executable scenarios;code access;data / benchmark;data / benchmark access
+https://github.com/BUAA-LAINS-LAB/BTS,github.com,1,S02,candidate documentation
+https://github.com/CoreSenseEU/aerostack2,github.com,1,A11,project / companion source
+https://github.com/CoreSenseEU/tb2_project,github.com,1,A11,code access
+https://github.com/ErcanErkalkan/Simulation/tree/v0.1.0,github.com,1,C11,code access
+https://github.com/NKU-MobFly-Robotics/GVP-MREP,github.com,1,A12,code access
+https://github.com/Robotics-STAR-Lab/SOAR,github.com,2,A01,code / executable scenarios;code access
+https://github.com/SimoesDP/Unicamp-UAV-Dataset,github.com,1,E10,data / benchmark access
+https://github.com/Smarome/UCDNet,github.com,2,B10,code access;data / benchmark access
+https://github.com/Truck-runmarathon/CAS_MSRS_Dataset,github.com,2,C05,data / benchmark;data / benchmark access
+https://github.com/VjiaLi/V2U4Real,github.com,4,B08,code / executable scenarios;code access;data / benchmark;data / benchmark access
+https://github.com/YunzeSong/Multi-UAVs-Task-Allocation-Algorithms,github.com,2,A03,code / executable scenarios;code access
+https://github.com/Zhengzijie/POMDP-IPSO,github.com,4,A07,code / executable scenarios;code access;data / benchmark;data / benchmark access
+https://github.com/acs-coder/FusionTrack,github.com,2,B06,code / executable scenarios;code access
+https://github.com/amirhebeish/multi-uav-formation-flight,github.com,2,S21,candidate data/project;candidate documentation
+https://github.com/btx0424/OmniDrones,github.com,2,E01;S16,candidate data/project;code access
+https://github.com/decargroup/miluv,github.com,2,C04,code / executable scenarios;code access
+https://github.com/fengtt42/U2UData,github.com,4,B02,code / executable scenarios;code access;data / benchmark;data / benchmark access
+https://github.com/huiyegit/UAV3D,github.com,2,B01,code / executable scenarios;code access
+https://github.com/konskara/TerraPlan,github.com,1,A13,code access
+https://github.com/lunarlab-gatech/HERCULES,github.com,2,C06,code / executable scenarios;code access
+https://github.com/merlresearch/ros2_caric,github.com,1,A15,code access
+https://github.com/namurproject/SAREnv,github.com,2,A04,code / executable scenarios;code access
+https://github.com/ntnu-arl/aerial_gym_simulator,github.com,1,E03,code access
+https://github.com/ntu-aris/caric_baseline,github.com,1,A14,code access
+https://github.com/reso1/LS-MCPP,github.com,1,S10,candidate data/project
+https://github.com/savvas-ap/mCPP-optimized-DARP,github.com,2,S22,candidate data/project;candidate documentation
+https://github.com/sijieaaa/UAVScenes,github.com,5,E08;S07;S14,candidate data/project;candidate documentation;code access;primary source
+https://github.com/soc12/mUDAI,github.com,1,A10,code access
+https://github.com/tau-intelligence/MuJoCo-drones-gym,github.com,2,E02,code access;scale evidence
+https://github.com/wang-jh18-SVM/Griffin,github.com,2,B09,code / executable scenarios;code access
+https://github.com/zhajirong/AirCopBench,github.com,2,B07,code / executable scenarios;code access
+https://github.com/zhangsheng93/MultiUAV-Plat,github.com,4,A06,code / executable scenarios;code access;data / benchmark;data / benchmark access
+https://huggingface.co/datasets/EasonFan/AirCopBench/tree/main,huggingface.co,2,B07,data / benchmark;data / benchmark access
+https://huggingface.co/datasets/GeorgiaTech/HERCULES,huggingface.co,4,C06;herculesdata2026,data / benchmark;data / benchmark access;literature / dataset record;literature reference
+https://huggingface.co/datasets/fengtt42/U2UData-2,huggingface.co,2,B05,data / benchmark;data / benchmark access
+https://huggingface.co/datasets/liuzh594/CoSwarm,huggingface.co,1,S02,candidate data/project
+https://huggingface.co/datasets/seanlxh123/FusionTrack,huggingface.co,2,B06,data / benchmark;data / benchmark access
+https://huggingface.co/datasets/sijieaaa/UAVScenes,huggingface.co,1,E08,data / benchmark access
+https://huggingface.co/datasets/wjh-svm/Griffin,huggingface.co,2,B09,data / benchmark;data / benchmark access
+https://huiyegit.github.io/UAV3D_Benchmark/,huiyegit.github.io,4,B01,data / benchmark;data / benchmark access;project / catalog;project / companion source
+https://ieeexplore.ieee.org/abstract/document/11079769,ieeexplore.ieee.org,3,S05;S13;caricreview2026,candidate documentation;literature / dataset record
+https://ieeexplore.ieee.org/document/10409589/,ieeexplore.ieee.org,4,E01;S16;omnidrones2024,candidate documentation;literature / dataset record;primary source;scale evidence
+https://ieeexplore.ieee.org/document/10802930/,ieeexplore.ieee.org,3,B10;ucdnet2024,literature / dataset record;primary source;reported outcome
+https://ieeexplore.ieee.org/document/11618062/,ieeexplore.ieee.org,1,d2cp2026,literature / dataset record
+https://link.springer.com/article/10.1007/s00500-025-11020-0,link.springer.com,1,acopriority2026,literature / dataset record
+https://link.springer.com/article/10.1007/s10791-026-10675-z,link.springer.com,5,A07;zheng2026,literature / dataset record;literature reference;primary reference;primary source;reported outcome
+https://lunarlab-gatech.github.io/HERCULES-website,lunarlab-gatech.github.io,2,C06,project / catalog;project / companion source
+https://ntu-aris.github.io/caric,ntu-aris.github.io,2,S05;S13,candidate data/project
+https://openaccess.thecvf.com/content/CVPR2026/papers/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.pdf,openaccess.thecvf.com,4,B08;v2u2026,literature / dataset record;literature reference;primary reference;primary source
+https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_UAVScenes_A_Multi-Modal_Dataset_for_UAVs_ICCV_2025_paper.pdf,openaccess.thecvf.com,1,uavscenes2025,literature / dataset record
+https://papers.neurips.cc/paper_files/paper/2025/hash/910ac01a3e5c5e7e67d64f23c0e1a740-Abstract-Datasets_and_Benchmarks_Track.html,papers.neurips.cc,4,B04;agc2025,literature / dataset record;literature reference;primary reference;primary source
+https://papers.nips.cc/paper_files/paper/2024/hash/643ea9b3843bd8f525ad8801437a2022-Abstract-Datasets_and_Benchmarks_Track.html,papers.nips.cc,4,B01;uav3d2024,literature / dataset record;literature reference;primary reference;primary source
+https://pengyu-team.github.io/S3E/,pengyu-team.github.io,1,S08,candidate data/project
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13552925/,pmc.ncbi.nlm.nih.gov,4,C04;miluv2026,literature / dataset record;literature reference;primary reference;primary source
+https://purr.purdue.edu/projects/cooperativepercep,purr.purdue.edu,2,S03;S11,candidate data/project
+https://research-information.bris.ac.uk/en/datasets/sarenv-v10/,research-information.bris.ac.uk,2,A04,project / catalog;project / companion source
+https://research-information.bris.ac.uk/en/publications/sarenv-an-open-source-dataset-and-benchmark-tool-for-informed-wil/,research-information.bris.ac.uk,4,A04;sarenv2025paper,literature / dataset record;literature reference;primary reference;primary source
+https://robotic-esp.com/datasets/osprey/,robotic-esp.com,1,E05,project / companion source
+https://shadow.merl.com/research/downloads/ros2_caric,shadow.merl.com,3,A15;ros2caric2026,literature / dataset record;primary source;scale evidence
+https://siheng-chen.github.io/dataset/coperception-uav/,siheng-chen.github.io,1,S06,candidate data/project
+https://sysu-star.github.io/SOAR,sysu-star.github.io,2,A01,project / catalog;project / companion source
+https://www.mdpi.com/2076-3417/14/17/7844,www.mdpi.com,1,voronoiattention2024,literature / dataset record
+https://www.mdpi.com/2076-3417/15/20/11211,www.mdpi.com,1,dqncoverage2025,literature / dataset record
+https://www.mdpi.com/2076-3417/16/12/6086,www.mdpi.com,2,rescuemappo2026,literature / dataset record;reported outcome
+https://www.mdpi.com/2504-446x/10/1/58,www.mdpi.com,5,A05;taher2026,literature / dataset record;literature reference;primary reference;primary source;reported outcome
+https://www.mdpi.com/2504-446x/9/8/530,www.mdpi.com,4,A03;song2025alloc,literature / dataset record;literature reference;primary reference;primary source
+https://www.nature.com/articles/s41597-025-06204-0,www.nature.com,5,B03;m3ot2025,literature / dataset record;literature reference;primary reference;primary source;reported outcome
+https://www.sciencedirect.com/science/article/pii/S0924271625004149,www.sciencedirect.com,1,E10,scale evidence
+https://zenodo.org/records/13692267,zenodo.org,4,C10;fanghets2024,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/13768604,zenodo.org,4,C09;uvdar2024,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/13866483,zenodo.org,4,A10;mudai_data2024,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/14658376,zenodo.org,1,S20,candidate documentation
+https://zenodo.org/records/14701641,zenodo.org,2,C02,data / benchmark;data / benchmark access
+https://zenodo.org/records/14796964,zenodo.org,7,E07;S09;S15;pastel2025,candidate data/project;candidate documentation;data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/14979685,zenodo.org,5,E06;S20;grapeslam2025,candidate data/project;data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/15336998,zenodo.org,2,C03,data / benchmark;data / benchmark access
+https://zenodo.org/records/15853476,zenodo.org,5,E13;S17;bsbtrain2025,candidate data/project;data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/16038089,zenodo.org,2,A02,data / benchmark;data / benchmark access
+https://zenodo.org/records/16299533,zenodo.org,3,E13;S17;bsbtest2025,candidate documentation;literature / dataset record;project / companion source
+https://zenodo.org/records/16743975,zenodo.org,5,E12;S19;msuav2025,candidate data/project;data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/16992976,zenodo.org,4,E11;idf2025,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/17903051,zenodo.org,3,A16;pantheon2025,data / benchmark access;literature / dataset record;primary source
+https://zenodo.org/records/19373220,zenodo.org,2,C07,data / benchmark;data / benchmark access
+https://zenodo.org/records/19677071,zenodo.org,3,E12;S19;msuavpaper2025,candidate documentation;literature / dataset record;project / companion source
+https://zenodo.org/records/19737360,zenodo.org,2,A08,data / benchmark;data / benchmark access
+https://zenodo.org/records/19999071,zenodo.org,3,C11;S18;fanetsim2026,candidate documentation;literature / dataset record;project / companion source
+https://zenodo.org/records/20369732,zenodo.org,5,C11;S18;fanetartifact2026,candidate data/project;data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/20378479,zenodo.org,4,C08;poc2_2026,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/20643214,zenodo.org,2,A09,data / benchmark;data / benchmark access
+https://zenodo.org/records/22784576,zenodo.org,4,D01;mvdrp2026,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zenodo.org/records/23243295,zenodo.org,4,A11;coresense2026,data / benchmark access;literature / dataset record;primary source;scale evidence
+https://zhangsheng93.github.io/multiuavweb/,zhangsheng93.github.io,2,A06,project / catalog;project / companion source

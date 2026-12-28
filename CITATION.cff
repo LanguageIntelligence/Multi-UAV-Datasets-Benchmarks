@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this catalog, please cite this record and the relevant primary sources."
+title: "Cooperative coverage and adaptive planning in multi-UAV systems: dataset and benchmark catalog"
+type: dataset
+version: "2026-12-28"
+authors:
+  - name: "Anonymous"
+repository-code: "https://github.com/LanguageIntelligence/Multi-UAV-Datasets-Benchmarks"
+keywords:
+  - multi-UAV systems
+  - cooperative coverage
+  - adaptive planning
+  - datasets
+  - benchmarks

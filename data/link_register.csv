@@ -1,0 +1,491 @@
+owner,role,url,evidence,note,domain
+A01,primary source,https://arxiv.org/abs/2409.02738,documentary source,Planner and scenario examples; no separate sensor dataset counted.,arxiv.org
+A01,code access,https://github.com/Robotics-STAR-Lab/SOAR,landing_retrieved,Planner and scenario examples; no separate sensor dataset counted.,github.com
+A01,project / companion source,https://sysu-star.github.io/SOAR,landing_retrieved,Planner and scenario examples; no separate sensor dataset counted.,sysu-star.github.io
+A02,primary source,https://doi.org/10.5281/zenodo.16038089,documentary source,"ROI and planned waypoints, not measured trajectories.",doi.org
+A02,data / benchmark access,https://zenodo.org/records/16038089,landing_retrieved,"ROI and planned waypoints, not measured trajectories.",zenodo.org
+A03,primary source,https://www.mdpi.com/2504-446x/9/8/530,documentary source,Paper explicitly names implementation; direct repository retrieval unsuccessful.,www.mdpi.com
+A03,code access,https://github.com/YunzeSong/Multi-UAVs-Task-Allocation-Algorithms,publisher_documented,Paper explicitly names implementation; direct repository retrieval unsuccessful.,github.com
+A04,primary source,https://research-information.bris.ac.uk/en/publications/sarenv-an-open-source-dataset-and-benchmark-tool-for-informed-wil/,documentary source,"2026 archive, primary 2025 paper; archive indexed by university.",research-information.bris.ac.uk
+A04,data / benchmark access,https://data.bris.ac.uk/data/en_GB/dataset/2k50yyk57qlrj27r4abckbrsfr,landing_retrieved,"2026 archive, primary 2025 paper; archive indexed by university.",data.bris.ac.uk
+A04,code access,https://github.com/namurproject/SAREnv,landing_retrieved,"2026 archive, primary 2025 paper; archive indexed by university.",github.com
+A04,project / companion source,https://research-information.bris.ac.uk/en/datasets/sarenv-v10/,landing_retrieved,"2026 archive, primary 2025 paper; archive indexed by university.",research-information.bris.ac.uk
+A05,primary source,https://www.mdpi.com/2504-446x/10/1/58,documentary source,Publisher names Figshare DOI; direct landing retrieval unsuccessful; extra scripts on request.,www.mdpi.com
+A05,data / benchmark access,https://doi.org/10.6084/m9.figshare.30787730,publisher_documented,Publisher names Figshare DOI; direct landing retrieval unsuccessful; extra scripts on request.,doi.org
+A06,primary source,https://doi.org/10.48550/arXiv.2606.31073,documentary source,Preprint; benchmark via GitHub release assets.,doi.org
+A06,data / benchmark access,https://github.com/zhangsheng93/MultiUAV-Plat,landing_retrieved,Preprint; benchmark via GitHub release assets.,github.com
+A06,code access,https://github.com/zhangsheng93/MultiUAV-Plat,landing_retrieved,Preprint; benchmark via GitHub release assets.,github.com
+A06,project / companion source,https://zhangsheng93.github.io/multiuavweb/,landing_retrieved,Preprint; benchmark via GitHub release assets.,zhangsheng93.github.io
+A07,primary source,https://link.springer.com/article/10.1007/s10791-026-10675-z,documentary source,"Public synthetic data and run results; operational coordinates, original simulator, checkpoints and field logs restricted.",link.springer.com
+A07,data / benchmark access,https://github.com/Zhengzijie/POMDP-IPSO,landing_retrieved,"Public synthetic data and run results; operational coordinates, original simulator, checkpoints and field logs restricted.",github.com
+A07,code access,https://github.com/Zhengzijie/POMDP-IPSO,landing_retrieved,"Public synthetic data and run results; operational coordinates, original simulator, checkpoints and field logs restricted.",github.com
+A08,primary source,https://doi.org/10.5281/zenodo.19737360,documentary source,"Simulated high-level coordination, not physical 500-UAV fleet.",doi.org
+A08,data / benchmark access,https://zenodo.org/records/19737360,landing_retrieved,"Simulated high-level coordination, not physical 500-UAV fleet.",zenodo.org
+A09,primary source,https://doi.org/10.5281/zenodo.20643214,documentary source,2026 v1; twelve outdoor runs; source training images not redistributed; separate field extension; indexed Zenodo record lists files.,doi.org
+A09,data / benchmark access,https://zenodo.org/records/20643214,primary_record_indexed,2026 v1; twelve outdoor runs; source training images not redistributed; separate field extension; indexed Zenodo record lists files.,zenodo.org
+A10,primary source,https://zenodo.org/records/13866483,documentary source,Images and maps are not necessarily a complete synchronized multi-agent trajectory log.,zenodo.org
+A10,data / benchmark access,https://zenodo.org/records/13866483,archive_listed,Images and maps are not necessarily a complete synchronized multi-agent trajectory log.,zenodo.org
+A10,code access,https://github.com/soc12/mUDAI,archive_listed,Images and maps are not necessarily a complete synchronized multi-agent trajectory log.,github.com
+A10,project / companion source,https://doi.org/10.1016/j.robot.2025.105297,archive_listed,Images and maps are not necessarily a complete synchronized multi-agent trajectory log.,doi.org
+A11,primary source,https://zenodo.org/records/23243295,documentary source,Replay cannot establish a new planner's causal performance without execution; indoor testbed.,zenodo.org
+A11,data / benchmark access,https://zenodo.org/records/23243295,archive_listed,Replay cannot establish a new planner's causal performance without execution; indoor testbed.,zenodo.org
+A11,code access,https://github.com/CoreSenseEU/tb2_project,archive_listed,Replay cannot establish a new planner's causal performance without execution; indoor testbed.,github.com
+A11,project / companion source,https://github.com/CoreSenseEU/aerostack2,archive_listed,Replay cannot establish a new planner's causal performance without execution; indoor testbed.,github.com
+A12,primary source,https://arxiv.org/abs/2408.05808,documentary source,Algorithm implementation; separate raw flight dataset not established.,arxiv.org
+A12,code access,https://github.com/NKU-MobFly-Robotics/GVP-MREP,repository_documented,Algorithm implementation; separate raw flight dataset not established.,github.com
+A12,project / companion source,https://doi.org/10.1109/IROS58592.2024.10801613,repository_documented,Algorithm implementation; separate raw flight dataset not established.,doi.org
+A13,primary source,https://arxiv.org/abs/2507.17519,documentary source,Preprint and code; do not infer raw datasets or multi-UAV field fleet size.,arxiv.org
+A13,code access,https://github.com/konskara/TerraPlan,paper_documented,Preprint and code; do not infer raw datasets or multi-UAV field fleet size.,github.com
+A14,primary source,https://arxiv.org/abs/2403.01225,documentary source,Not a new 2024 raw dataset; original benchmark not recounted.,arxiv.org
+A14,code access,https://github.com/ntu-aris/caric_baseline,paper_documented,Not a new 2024 raw dataset; original benchmark not recounted.,github.com
+A15,primary source,https://shadow.merl.com/research/downloads/ros2_caric,documentary source,Not a separate new flight dataset; original scenario lineage retained.,shadow.merl.com
+A15,code access,https://github.com/merlresearch/ros2_caric,repository_documented,Not a separate new flight dataset; original scenario lineage retained.,github.com
+A16,primary source,https://zenodo.org/records/17903051,documentary source,Outputs only; unobserved regions excluded; no full counterfactual planner evaluation.,zenodo.org
+A16,data / benchmark access,https://zenodo.org/records/17903051,archive_listed,Outputs only; unobserved regions excluded; no full counterfactual planner evaluation.,zenodo.org
+B01,primary source,https://papers.nips.cc/paper_files/paper/2024/hash/643ea9b3843bd8f525ad8801437a2022-Abstract-Datasets_and_Benchmarks_Track.html,documentary source,Project provides cloud-download links; archive contents not checked.,papers.nips.cc
+B01,data / benchmark access,https://huiyegit.github.io/UAV3D_Benchmark/,landing_retrieved,Project provides cloud-download links; archive contents not checked.,huiyegit.github.io
+B01,code access,https://github.com/huiyegit/UAV3D,landing_retrieved,Project provides cloud-download links; archive contents not checked.,github.com
+B01,project / companion source,https://huiyegit.github.io/UAV3D_Benchmark/,landing_retrieved,Project provides cloud-download links; archive contents not checked.,huiyegit.github.io
+B02,primary source,https://doi.org/10.1145/3664647.3681151,documentary source,Data download instructions; predecessor of U2UData+.,doi.org
+B02,data / benchmark access,https://github.com/fengtt42/U2UData,landing_retrieved,Data download instructions; predecessor of U2UData+.,github.com
+B02,code access,https://github.com/fengtt42/U2UData,landing_retrieved,Data download instructions; predecessor of U2UData+.,github.com
+B03,primary source,https://www.nature.com/articles/s41597-025-06204-0,documentary source,NLM confirms Figshare deposit and license; direct DOI retrieval unsuccessful.,www.nature.com
+B03,data / benchmark access,https://doi.org/10.6084/m9.figshare.28308887.v1,primary_record_indexed,NLM confirms Figshare deposit and license; direct DOI retrieval unsuccessful.,doi.org
+B03,project / companion source,https://datasetcatalog.nlm.nih.gov/dataset?q=0001204085,primary_record_indexed,NLM confirms Figshare deposit and license; direct DOI retrieval unsuccessful.,datasetcatalog.nlm.nih.gov
+B04,primary source,https://papers.neurips.cc/paper_files/paper/2025/hash/910ac01a3e5c5e7e67d64f23c0e1a740-Abstract-Datasets_and_Benchmarks_Track.html,documentary source,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ.",papers.neurips.cc
+B04,data / benchmark access,https://github.com/AGC-Drive/AGC-Drive,landing_retrieved,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ.",github.com
+B04,code access,https://github.com/AGC-Drive/AGC-Drive,landing_retrieved,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ.",github.com
+B04,project / companion source,https://agc-drive.github.io/,landing_retrieved,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ.",agc-drive.github.io
+B05,primary source,https://doi.org/10.1609/aaai.v40i3.37158,documentary source,"2026 final paper, 2025 preprint; extends U2UData. Code link not separately verified.",doi.org
+B05,data / benchmark access,https://huggingface.co/datasets/fengtt42/U2UData-2,landing_retrieved,"2026 final paper, 2025 preprint; extends U2UData. Code link not separately verified.",huggingface.co
+B05,project / companion source,https://fengtt42.github.io/U2UData-2/,landing_retrieved,"2026 final paper, 2025 preprint; extends U2UData. Code link not separately verified.",fengtt42.github.io
+B06,primary source,https://arxiv.org/abs/2505.18727,documentary source,ECCV 2026; paper text via arXiv; count released annotated subset.,arxiv.org
+B06,data / benchmark access,https://huggingface.co/datasets/seanlxh123/FusionTrack,landing_retrieved,ECCV 2026; paper text via arXiv; count released annotated subset.,huggingface.co
+B06,code access,https://github.com/acs-coder/FusionTrack,landing_retrieved,ECCV 2026; paper text via arXiv; count released annotated subset.,github.com
+B07,primary source,https://doi.org/10.1609/aaai.v40i2.37126,documentary source,Repository lists June 2026 correction. VQA is not coverage.,doi.org
+B07,data / benchmark access,https://huggingface.co/datasets/EasonFan/AirCopBench/tree/main,landing_retrieved,Repository lists June 2026 correction. VQA is not coverage.,huggingface.co
+B07,code access,https://github.com/zhajirong/AirCopBench,landing_retrieved,Repository lists June 2026 correction. VQA is not coverage.,github.com
+B07,project / companion source,https://embodiedcity.github.io/AirCopBench/,landing_retrieved,Repository lists June 2026 correction. VQA is not coverage.,embodiedcity.github.io
+B08,primary source,https://openaccess.thecvf.com/content/CVPR2026/papers/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.pdf,documentary source,README reports July 2026 links; archive completeness not tested.,openaccess.thecvf.com
+B08,data / benchmark access,https://github.com/VjiaLi/V2U4Real,landing_retrieved,README reports July 2026 links; archive completeness not tested.,github.com
+B08,code access,https://github.com/VjiaLi/V2U4Real,landing_retrieved,README reports July 2026 links; archive completeness not tested.,github.com
+B09,primary source,https://dblp.org/rec/conf/aaai/WangCZZHYZHXW26,documentary source,2025 v1 deposit and 2026 final AAAI publication; heterogeneous setting.,dblp.org
+B09,data / benchmark access,https://huggingface.co/datasets/wjh-svm/Griffin,landing_retrieved,2025 v1 deposit and 2026 final AAAI publication; heterogeneous setting.,huggingface.co
+B09,code access,https://github.com/wang-jh18-SVM/Griffin,landing_retrieved,2025 v1 deposit and 2026 final AAAI publication; heterogeneous setting.,github.com
+B10,primary source,https://ieeexplore.ieee.org/document/10802930/,documentary source,Dataset route via project; older comparison CoPerception-UAV not recounted; no coverage metric.,ieeexplore.ieee.org
+B10,data / benchmark access,https://github.com/Smarome/UCDNet,repository_documented,Dataset route via project; older comparison CoPerception-UAV not recounted; no coverage metric.,github.com
+B10,code access,https://github.com/Smarome/UCDNet,repository_documented,Dataset route via project; older comparison CoPerception-UAV not recounted; no coverage metric.,github.com
+C01,primary source,https://doi.org/10.1038/s41597-025-04808-0,documentary source,Figshare landing resolves; prescribed formations and UWB measurements.,doi.org
+C01,data / benchmark access,https://doi.org/10.6084/m9.figshare.28121846,landing_retrieved,Figshare landing resolves; prescribed formations and UWB measurements.,doi.org
+C02,primary source,https://doi.org/10.3390/drones9020080,documentary source,Indexed Zenodo record describes collaborative forest mapping; direct retrieval limited.,doi.org
+C02,data / benchmark access,https://zenodo.org/records/14701641,primary_record_indexed,Indexed Zenodo record describes collaborative forest mapping; direct retrieval limited.,zenodo.org
+C03,primary source,https://doi.org/10.1109/CNS66487.2025.11194990,documentary source,Record indexed; direct open unsuccessful; network component only.,doi.org
+C03,data / benchmark access,https://zenodo.org/records/15336998,primary_record_indexed,Record indexed; direct open unsuccessful; network component only.,zenodo.org
+C04,primary source,https://pmc.ncbi.nlm.nih.gov/articles/PMC13552925/,documentary source,NLM indexes 2025 deposit; final article and devkit confirm link.,pmc.ncbi.nlm.nih.gov
+C04,data / benchmark access,https://doi.org/10.25452/figshare.plus.28386041.v1,landing_retrieved,NLM indexes 2025 deposit; final article and devkit confirm link.,doi.org
+C04,code access,https://github.com/decargroup/miluv,landing_retrieved,NLM indexes 2025 deposit; final article and devkit confirm link.,github.com
+C04,project / companion source,https://decargroup.github.io/miluv/,landing_retrieved,NLM indexes 2025 deposit; final article and devkit confirm link.,decargroup.github.io
+C05,primary source,https://doi.org/10.1016/j.jag.2026.105387,documentary source,GitHub data landing links Baidu Netdisk; not algorithm code release.,doi.org
+C05,data / benchmark access,https://github.com/Truck-runmarathon/CAS_MSRS_Dataset,landing_retrieved,GitHub data landing links Baidu Netdisk; not algorithm code release.,github.com
+C06,primary source,https://doi.org/10.48550/arXiv.2606.22756,documentary source,Preprint; active mixed aerial-ground simulator and generated benchmark.,doi.org
+C06,data / benchmark access,https://huggingface.co/datasets/GeorgiaTech/HERCULES,landing_retrieved,Preprint; active mixed aerial-ground simulator and generated benchmark.,huggingface.co
+C06,code access,https://github.com/lunarlab-gatech/HERCULES,landing_retrieved,Preprint; active mixed aerial-ground simulator and generated benchmark.,github.com
+C06,project / companion source,https://lunarlab-gatech.github.io/HERCULES-website,landing_retrieved,Preprint; active mixed aerial-ground simulator and generated benchmark.,lunarlab-gatech.github.io
+C07,primary source,https://doi.org/10.5281/zenodo.19373220,documentary source,Version 2 network traces; mission coupling needed.,doi.org
+C07,data / benchmark access,https://zenodo.org/records/19373220,landing_retrieved,Version 2 network traces; mission coupling needed.,zenodo.org
+C08,primary source,https://zenodo.org/records/20378479,documentary source,No benchmark mission denominator established; separate archive from 2025 proof of concept.,zenodo.org
+C08,data / benchmark access,https://zenodo.org/records/20378479,archive_listed,No benchmark mission denominator established; separate archive from 2025 proof of concept.,zenodo.org
+C09,primary source,https://zenodo.org/records/13768604,documentary source,"Relative sensing, not area coverage; check data and software terms separately.",zenodo.org
+C09,data / benchmark access,https://zenodo.org/records/13768604,archive_listed,"Relative sensing, not area coverage; check data and software terms separately.",zenodo.org
+C10,primary source,https://zenodo.org/records/13692267,documentary source,Network-only defensive assessment; no realized coverage or flight geometry.,zenodo.org
+C10,data / benchmark access,https://zenodo.org/records/13692267,archive_listed,Network-only defensive assessment; no realized coverage or flight geometry.,zenodo.org
+C11,primary source,https://zenodo.org/records/20369732,documentary source,Not independent physical swarm data; routing simulation needs planner integration.,zenodo.org
+C11,data / benchmark access,https://zenodo.org/records/20369732,archive_listed,Not independent physical swarm data; routing simulation needs planner integration.,zenodo.org
+C11,code access,https://github.com/ErcanErkalkan/Simulation/tree/v0.1.0,archive_listed,Not independent physical swarm data; routing simulation needs planner integration.,github.com
+C11,project / companion source,https://zenodo.org/records/19999071,archive_listed,Not independent physical swarm data; routing simulation needs planner integration.,zenodo.org
+D01,primary source,https://zenodo.org/records/22784576,documentary source,"Heterogeneous logistics task, not area-sensing coverage; anonymous authorship.",zenodo.org
+D01,data / benchmark access,https://zenodo.org/records/22784576,archive_listed,"Heterogeneous logistics task, not area-sensing coverage; anonymous authorship.",zenodo.org
+D02,primary source,https://data.mendeley.com/datasets/ygxgwrfmvp/1,documentary source,Not coverage footprints or actual drone telemetry; benchmark generation lineage.,data.mendeley.com
+D02,data / benchmark access,https://data.mendeley.com/datasets/ygxgwrfmvp/1,archive_listed,Not coverage footprints or actual drone telemetry; benchmark generation lineage.,data.mendeley.com
+D03,primary source,https://data.mendeley.com/datasets/2przkb88h2/1,documentary source,Routing constraint transfer only; not proof of cooperative aerial sensing.,data.mendeley.com
+D03,data / benchmark access,https://data.mendeley.com/datasets/2przkb88h2/1,archive_listed,Routing constraint transfer only; not proof of cooperative aerial sensing.,data.mendeley.com
+E01,primary source,https://ieeexplore.ieee.org/document/10409589/,documentary source,"Publication-in-window software, not a newly released 2024 dataset; coverage task must be supplied.",ieeexplore.ieee.org
+E01,code access,https://github.com/btx0424/OmniDrones,repository_documented,"Publication-in-window software, not a newly released 2024 dataset; coverage task must be supplied.",github.com
+E02,primary source,https://arxiv.org/abs/2606.08039,documentary source,Preprint; no standardized area coverage benchmark established.,arxiv.org
+E02,code access,https://github.com/tau-intelligence/MuJoCo-drones-gym,repository_documented,Preprint; no standardized area coverage benchmark established.,github.com
+E03,primary source,https://arxiv.org/abs/2503.01471,documentary source,Parallel environments do not imply interacting drone fleets.,arxiv.org
+E03,code access,https://github.com/ntnu-arl/aerial_gym_simulator,paper_documented,Parallel environments do not imply interacting drone fleets.,github.com
+E04,primary source,https://arxiv.org/abs/2605.01371,documentary source,"Single-agent capability; no verified multi-UAV coordination, resource files not downloaded.",arxiv.org
+E04,data / benchmark access,https://4amgodvzx.github.io/ESAR.github.io,paper_documented,"Single-agent capability; no verified multi-UAV coordination, resource files not downloaded.",4amgodvzx.github.io
+E04,project / companion source,https://4amgodvzx.github.io/ESAR.github.io,paper_documented,"Single-agent capability; no verified multi-UAV coordination, resource files not downloaded.",4amgodvzx.github.io
+E05,primary source,https://dynamic.robots.ox.ac.uk/datasets/oxford-osprey/,documentary source,Multi-session is not multi-UAV; use for geometry and SLAM calibration.,dynamic.robots.ox.ac.uk
+E05,data / benchmark access,https://dynamic.robots.ox.ac.uk/datasets/oxford-osprey/,repository_documented,Multi-session is not multi-UAV; use for geometry and SLAM calibration.,dynamic.robots.ox.ac.uk
+E05,project / companion source,https://robotic-esp.com/datasets/osprey/,repository_documented,Multi-session is not multi-UAV; use for geometry and SLAM calibration.,robotic-esp.com
+E06,primary source,https://zenodo.org/records/14979685,documentary source,Manual single-UAV imagery; no cooperative trajectories.,zenodo.org
+E06,data / benchmark access,https://zenodo.org/records/14979685,archive_listed,Manual single-UAV imagery; no cooperative trajectories.,zenodo.org
+E07,primary source,https://zenodo.org/records/14796964,documentary source,Multiple sensors do not mean multiple agents.,zenodo.org
+E07,data / benchmark access,https://zenodo.org/records/14796964,archive_listed,Multiple sensors do not mean multiple agents.,zenodo.org
+E08,primary source,https://github.com/sijieaaa/UAVScenes,documentary source,Not a new cooperative dataset; maintain split provenance.,github.com
+E08,data / benchmark access,https://huggingface.co/datasets/sijieaaa/UAVScenes,repository_documented,Not a new cooperative dataset; maintain split provenance.,huggingface.co
+E08,code access,https://github.com/sijieaaa/UAVScenes,repository_documented,Not a new cooperative dataset; maintain split provenance.,github.com
+E09,primary source,https://datasetcatalog.nlm.nih.gov/dataset?q=0001989943,documentary source,Primary DOI indexed but direct retrieval not established; no mission trajectories.,datasetcatalog.nlm.nih.gov
+E09,data / benchmark access,https://doi.org/10.5281/zenodo.17405074,primary_record_indexed,Primary DOI indexed but direct retrieval not established; no mission trajectories.,doi.org
+E10,primary source,https://doi.org/10.1016/j.isprsjprs.2025.10.026,documentary source,Human detection supports sensing module but not coverage.,doi.org
+E10,data / benchmark access,https://github.com/SimoesDP/Unicamp-UAV-Dataset,paper_documented,Human detection supports sensing module but not coverage.,github.com
+E11,primary source,https://zenodo.org/records/16992976,documentary source,Not 240 simultaneous aircraft; suitable for dynamics/energy modeling only.,zenodo.org
+E11,data / benchmark access,https://zenodo.org/records/16992976,archive_listed,Not 240 simultaneous aircraft; suitable for dynamics/energy modeling only.,zenodo.org
+E12,primary source,https://zenodo.org/records/16743975,documentary source,"Check overlap, original licenses and splits; not multi-agent trajectories.",zenodo.org
+E12,data / benchmark access,https://zenodo.org/records/16743975,archive_listed,"Check overlap, original licenses and splits; not multi-agent trajectories.",zenodo.org
+E12,project / companion source,https://zenodo.org/records/19677071,archive_listed,"Check overlap, original licenses and splits; not multi-agent trajectories.",zenodo.org
+E13,primary source,https://zenodo.org/records/15853476,documentary source,Not necessarily fresh captures; not evidence of interacting UAV planners.,zenodo.org
+E13,data / benchmark access,https://zenodo.org/records/15853476,archive_listed,Not necessarily fresh captures; not evidence of interacting UAV planners.,zenodo.org
+E13,project / companion source,https://zenodo.org/records/16299533,archive_listed,Not necessarily fresh captures; not evidence of interacting UAV planners.,zenodo.org
+sun2026,literature / dataset record,https://doi.org/10.7641/CTA.2024.40006,bibliographic or deposit evidence,related review,doi.org
+sun2026,DOI identifier,https://doi.org/10.7641/CTA.2024.40006,identifier recorded,Not a live resolver test.,doi.org
+rahman2025,literature / dataset record,https://doi.org/10.3390/drones9040263,bibliographic or deposit evidence,related review,doi.org
+rahman2025,DOI identifier,https://doi.org/10.3390/drones9040263,identifier recorded,Not a live resolver test.,doi.org
+li2026survey,literature / dataset record,https://doi.org/10.3390/drones10010011,bibliographic or deposit evidence,related review,doi.org
+li2026survey,DOI identifier,https://doi.org/10.3390/drones10010011,identifier recorded,Not a live resolver test.,doi.org
+ghauri2024,literature / dataset record,https://doi.org/10.3390/jsan13050047,bibliographic or deposit evidence,related review,doi.org
+ghauri2024,DOI identifier,https://doi.org/10.3390/jsan13050047,identifier recorded,Not a live resolver test.,doi.org
+alqefari2025,literature / dataset record,https://doi.org/10.3390/drones9010075,bibliographic or deposit evidence,related review,doi.org
+alqefari2025,DOI identifier,https://doi.org/10.3390/drones9010075,identifier recorded,Not a live resolver test.,doi.org
+zhang2026survey,literature / dataset record,https://doi.org/10.1016/j.jiixd.2026.08.005,bibliographic or deposit evidence,related review,doi.org
+zhang2026survey,DOI identifier,https://doi.org/10.1016/j.jiixd.2026.08.005,identifier recorded,Not a live resolver test.,doi.org
+ejaz2026,literature / dataset record,https://doi.org/10.1016/j.vehcom.2026.101043,bibliographic or deposit evidence,related review,doi.org
+ejaz2026,DOI identifier,https://doi.org/10.1016/j.vehcom.2026.101043,identifier recorded,Not a live resolver test.,doi.org
+guven2024,literature / dataset record,https://doi.org/10.1016/j.adhoc.2024.103520,bibliographic or deposit evidence,method context,doi.org
+guven2024,DOI identifier,https://doi.org/10.1016/j.adhoc.2024.103520,identifier recorded,Not a live resolver test.,doi.org
+kumari2025,literature / dataset record,https://doi.org/10.1016/j.adhoc.2025.103966,bibliographic or deposit evidence,method context,doi.org
+kumari2025,DOI identifier,https://doi.org/10.1016/j.adhoc.2025.103966,identifier recorded,Not a live resolver test.,doi.org
+soar2024,literature / dataset record,https://arxiv.org/abs/2409.02738,bibliographic or deposit evidence,resource evidence,arxiv.org
+uav3d2024,literature / dataset record,https://papers.nips.cc/paper_files/paper/2024/hash/643ea9b3843bd8f525ad8801437a2022-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic or deposit evidence,resource evidence,papers.nips.cc
+uav3d2024,DOI identifier,https://doi.org/10.52202/079017-1760,identifier recorded,Not a live resolver test.,doi.org
+u2udata2024,literature / dataset record,https://doi.org/10.1145/3664647.3681151,bibliographic or deposit evidence,resource evidence,doi.org
+u2udata2024,DOI identifier,https://doi.org/10.1145/3664647.3681151,identifier recorded,Not a live resolver test.,doi.org
+song2025alloc,literature / dataset record,https://www.mdpi.com/2504-446x/9/8/530,bibliographic or deposit evidence,resource evidence,www.mdpi.com
+song2025alloc,DOI identifier,https://doi.org/10.3390/drones9080530,identifier recorded,Not a live resolver test.,doi.org
+sarenv2025paper,literature / dataset record,https://research-information.bris.ac.uk/en/publications/sarenv-an-open-source-dataset-and-benchmark-tool-for-informed-wil/,bibliographic or deposit evidence,resource evidence,research-information.bris.ac.uk
+sarenv2025paper,DOI identifier,https://doi.org/10.3390/drones9090628,identifier recorded,Not a live resolver test.,doi.org
+m3ot2025,literature / dataset record,https://www.nature.com/articles/s41597-025-06204-0,bibliographic or deposit evidence,resource evidence,www.nature.com
+m3ot2025,DOI identifier,https://doi.org/10.1038/s41597-025-06204-0,identifier recorded,Not a live resolver test.,doi.org
+taher2026,literature / dataset record,https://www.mdpi.com/2504-446x/10/1/58,bibliographic or deposit evidence,resource evidence,www.mdpi.com
+taher2026,DOI identifier,https://doi.org/10.3390/drones10010058,identifier recorded,Not a live resolver test.,doi.org
+u2uplus2026,literature / dataset record,https://doi.org/10.1609/aaai.v40i3.37158,bibliographic or deposit evidence,resource evidence,doi.org
+u2uplus2026,DOI identifier,https://doi.org/10.1609/aaai.v40i3.37158,identifier recorded,Not a live resolver test.,doi.org
+multiuavplat2026,literature / dataset record,https://doi.org/10.48550/arXiv.2606.31073,bibliographic or deposit evidence,resource evidence,doi.org
+multiuavplat2026,DOI identifier,https://doi.org/10.48550/arXiv.2606.31073,identifier recorded,Not a live resolver test.,doi.org
+miluvdata2025,literature / dataset record,https://doi.org/10.25452/figshare.plus.28386041.v1,bibliographic or deposit evidence,resource evidence,doi.org
+miluvdata2025,DOI identifier,https://doi.org/10.25452/figshare.plus.28386041.v1,identifier recorded,Not a live resolver test.,doi.org
+miluv2026,literature / dataset record,https://pmc.ncbi.nlm.nih.gov/articles/PMC13552925/,bibliographic or deposit evidence,resource evidence,pmc.ncbi.nlm.nih.gov
+miluv2026,DOI identifier,https://doi.org/10.1177/02783649251405898,identifier recorded,Not a live resolver test.,doi.org
+roi2025,literature / dataset record,https://doi.org/10.5281/zenodo.16038089,bibliographic or deposit evidence,resource evidence,doi.org
+roi2025,DOI identifier,https://doi.org/10.5281/zenodo.16038089,identifier recorded,Not a live resolver test.,doi.org
+sarenv2026,literature / dataset record,https://doi.org/10.5523/bris.2k50yyk57qlrj27r4abckbrsfr,bibliographic or deposit evidence,resource evidence,doi.org
+sarenv2026,DOI identifier,https://doi.org/10.5523/bris.2k50yyk57qlrj27r4abckbrsfr,identifier recorded,Not a live resolver test.,doi.org
+zheng2026,literature / dataset record,https://link.springer.com/article/10.1007/s10791-026-10675-z,bibliographic or deposit evidence,resource evidence,link.springer.com
+zheng2026,DOI identifier,https://doi.org/10.1007/s10791-026-10675-z,identifier recorded,Not a live resolver test.,doi.org
+swarmsteward2026,literature / dataset record,https://doi.org/10.5281/zenodo.19737360,bibliographic or deposit evidence,resource evidence,doi.org
+swarmsteward2026,DOI identifier,https://doi.org/10.5281/zenodo.19737360,identifier recorded,Not a live resolver test.,doi.org
+salinas2025,literature / dataset record,https://doi.org/10.1109/ICAR65334.2025.11338748,bibliographic or deposit evidence,method context,doi.org
+salinas2025,DOI identifier,https://doi.org/10.1109/ICAR65334.2025.11338748,identifier recorded,Not a live resolver test.,doi.org
+shang2025,literature / dataset record,https://doi.org/10.1016/j.phycom.2025.102898,bibliographic or deposit evidence,method context,doi.org
+shang2025,DOI identifier,https://doi.org/10.1016/j.phycom.2025.102898,identifier recorded,Not a live resolver test.,doi.org
+cao2025,literature / dataset record,https://doi.org/10.1093/jcde/qwaf031,bibliographic or deposit evidence,method context,doi.org
+cao2025,DOI identifier,https://doi.org/10.1093/jcde/qwaf031,identifier recorded,Not a live resolver test.,doi.org
+agc2025,literature / dataset record,https://papers.neurips.cc/paper_files/paper/2025/hash/910ac01a3e5c5e7e67d64f23c0e1a740-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic or deposit evidence,resource evidence,papers.neurips.cc
+agc2025,DOI identifier,https://doi.org/10.52202/085713-3358,identifier recorded,Not a live resolver test.,doi.org
+fusiontrack2026,literature / dataset record,https://arxiv.org/abs/2505.18727,bibliographic or deposit evidence,resource evidence,arxiv.org
+aircop2026,literature / dataset record,https://doi.org/10.1609/aaai.v40i2.37126,bibliographic or deposit evidence,resource evidence,doi.org
+aircop2026,DOI identifier,https://doi.org/10.1609/aaai.v40i2.37126,identifier recorded,Not a live resolver test.,doi.org
+v2u2026,literature / dataset record,https://openaccess.thecvf.com/content/CVPR2026/papers/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.pdf,bibliographic or deposit evidence,resource evidence,openaccess.thecvf.com
+uwbcluster2025,literature / dataset record,https://doi.org/10.1038/s41597-025-04808-0,bibliographic or deposit evidence,resource evidence,doi.org
+uwbcluster2025,DOI identifier,https://doi.org/10.1038/s41597-025-04808-0,identifier recorded,Not a live resolver test.,doi.org
+forestry2025,literature / dataset record,https://doi.org/10.3390/drones9020080,bibliographic or deposit evidence,resource evidence,doi.org
+forestry2025,DOI identifier,https://doi.org/10.3390/drones9020080,identifier recorded,Not a live resolver test.,doi.org
+forestrydata2025,literature / dataset record,https://doi.org/10.5281/zenodo.14701641,bibliographic or deposit evidence,resource evidence,doi.org
+forestrydata2025,DOI identifier,https://doi.org/10.5281/zenodo.14701641,identifier recorded,Not a live resolver test.,doi.org
+uavids2025,literature / dataset record,https://doi.org/10.1109/CNS66487.2025.11194990,bibliographic or deposit evidence,resource evidence,doi.org
+uavids2025,DOI identifier,https://doi.org/10.1109/CNS66487.2025.11194990,identifier recorded,Not a live resolver test.,doi.org
+msrs2026,literature / dataset record,https://doi.org/10.1016/j.jag.2026.105387,bibliographic or deposit evidence,resource evidence,doi.org
+msrs2026,DOI identifier,https://doi.org/10.1016/j.jag.2026.105387,identifier recorded,Not a live resolver test.,doi.org
+hercules2026,literature / dataset record,https://doi.org/10.48550/arXiv.2606.22756,bibliographic or deposit evidence,resource evidence,doi.org
+hercules2026,DOI identifier,https://doi.org/10.48550/arXiv.2606.22756,identifier recorded,Not a live resolver test.,doi.org
+herculesdata2026,literature / dataset record,https://huggingface.co/datasets/GeorgiaTech/HERCULES,bibliographic or deposit evidence,resource evidence,huggingface.co
+fanet2026,literature / dataset record,https://doi.org/10.5281/zenodo.19373220,bibliographic or deposit evidence,resource evidence,doi.org
+fanet2026,DOI identifier,https://doi.org/10.5281/zenodo.19373220,identifier recorded,Not a live resolver test.,doi.org
+fanetpaper2026,literature / dataset record,https://doi.org/10.5455/jjcit.71-1769200515,bibliographic or deposit evidence,resource evidence,doi.org
+fanetpaper2026,DOI identifier,https://doi.org/10.5455/jjcit.71-1769200515,identifier recorded,Not a live resolver test.,doi.org
+chen2025,literature / dataset record,https://doi.org/10.1109/JSEN.2025.3580995,bibliographic or deposit evidence,method context,doi.org
+chen2025,DOI identifier,https://doi.org/10.1109/JSEN.2025.3580995,identifier recorded,Not a live resolver test.,doi.org
+yuan2026,literature / dataset record,https://doi.org/10.1016/j.ins.2026.123660,bibliographic or deposit evidence,method context,doi.org
+yuan2026,DOI identifier,https://doi.org/10.1016/j.ins.2026.123660,identifier recorded,Not a live resolver test.,doi.org
+swarmfield2026,literature / dataset record,https://doi.org/10.5281/zenodo.20643214,bibliographic or deposit evidence,resource evidence,doi.org
+swarmfield2026,DOI identifier,https://doi.org/10.5281/zenodo.20643214,identifier recorded,Not a live resolver test.,doi.org
+griffin2026,literature / dataset record,https://dblp.org/rec/conf/aaai/WangCZZHYZHXW26,bibliographic or deposit evidence,resource evidence,dblp.org
+griffin2026,DOI identifier,https://doi.org/10.1609/aaai.v40i12.37951,identifier recorded,Not a live resolver test.,doi.org
+mudai_data2024,literature / dataset record,https://zenodo.org/records/13866483,bibliographic or deposit evidence,field dataset,zenodo.org
+mudai_data2024,DOI identifier,https://doi.org/10.5281/zenodo.13866483,identifier recorded,Not a live resolver test.,doi.org
+mudai_paper2026,literature / dataset record,https://doi.org/10.1016/j.robot.2025.105297,bibliographic or deposit evidence,algorithm with data and code,doi.org
+mudai_paper2026,DOI identifier,https://doi.org/10.1016/j.robot.2025.105297,identifier recorded,Not a live resolver test.,doi.org
+coresense2026,literature / dataset record,https://zenodo.org/records/23243295,bibliographic or deposit evidence,field dataset,zenodo.org
+coresense2026,DOI identifier,https://doi.org/10.5281/zenodo.23243295,identifier recorded,Not a live resolver test.,doi.org
+gvpmrep2024,literature / dataset record,https://arxiv.org/abs/2408.05808,bibliographic or deposit evidence,planner code,arxiv.org
+gvpmrep2024,DOI identifier,https://doi.org/10.1109/IROS58592.2024.10801613,identifier recorded,Not a live resolver test.,doi.org
+terraplan2025,literature / dataset record,https://arxiv.org/abs/2507.17519,bibliographic or deposit evidence,planner code,arxiv.org
+terraplan2025,DOI identifier,https://doi.org/10.48550/arXiv.2507.17519,identifier recorded,Not a live resolver test.,doi.org
+caricbaseline2024,literature / dataset record,https://arxiv.org/abs/2403.01225,bibliographic or deposit evidence,planner code,arxiv.org
+caricbaseline2024,DOI identifier,https://doi.org/10.48550/arXiv.2403.01225,identifier recorded,Not a live resolver test.,doi.org
+ros2caric2026,literature / dataset record,https://shadow.merl.com/research/downloads/ros2_caric,bibliographic or deposit evidence,benchmark implementation,shadow.merl.com
+pantheon2025,literature / dataset record,https://zenodo.org/records/17903051,bibliographic or deposit evidence,scenario output data,zenodo.org
+pantheon2025,DOI identifier,https://doi.org/10.5281/zenodo.17903051,identifier recorded,Not a live resolver test.,doi.org
+ucdnet2024,literature / dataset record,https://ieeexplore.ieee.org/document/10802930/,bibliographic or deposit evidence,cooperative perception data and code,ieeexplore.ieee.org
+ucdnet2024,DOI identifier,https://doi.org/10.1109/TGRS.2024.3517594,identifier recorded,Not a live resolver test.,doi.org
+poc2_2026,literature / dataset record,https://zenodo.org/records/20378479,bibliographic or deposit evidence,integrated field data,zenodo.org
+poc2_2026,DOI identifier,https://doi.org/10.5281/zenodo.20378479,identifier recorded,Not a live resolver test.,doi.org
+uvdar2024,literature / dataset record,https://zenodo.org/records/13768604,bibliographic or deposit evidence,cooperative localization,zenodo.org
+uvdar2024,DOI identifier,https://doi.org/10.5281/zenodo.13768604,identifier recorded,Not a live resolver test.,doi.org
+fanghets2024,literature / dataset record,https://zenodo.org/records/13692267,bibliographic or deposit evidence,network reliability data,zenodo.org
+fanghets2024,DOI identifier,https://doi.org/10.5281/zenodo.13692267,identifier recorded,Not a live resolver test.,doi.org
+fanetartifact2026,literature / dataset record,https://zenodo.org/records/20369732,bibliographic or deposit evidence,network replay and trace generation,zenodo.org
+fanetartifact2026,DOI identifier,https://doi.org/10.5281/zenodo.20369732,identifier recorded,Not a live resolver test.,doi.org
+fanetsim2026,literature / dataset record,https://zenodo.org/records/19999071,bibliographic or deposit evidence,companion implementation,zenodo.org
+fanetsim2026,DOI identifier,https://doi.org/10.5281/zenodo.19999071,identifier recorded,Not a live resolver test.,doi.org
+mvdrp2026,literature / dataset record,https://zenodo.org/records/22784576,bibliographic or deposit evidence,routing instances,zenodo.org
+mvdrp2026,DOI identifier,https://doi.org/10.5281/zenodo.22784576,identifier recorded,Not a live resolver test.,doi.org
+mdrpp2026,literature / dataset record,https://data.mendeley.com/datasets/ygxgwrfmvp/1,bibliographic or deposit evidence,routing instances,data.mendeley.com
+mdrpp2026,DOI identifier,https://doi.org/10.17632/ygxgwrfmvp.1,identifier recorded,Not a live resolver test.,doi.org
+pickup2026,literature / dataset record,https://data.mendeley.com/datasets/2przkb88h2/1,bibliographic or deposit evidence,routing instances,data.mendeley.com
+pickup2026,DOI identifier,https://doi.org/10.17632/2przkb88h2.1,identifier recorded,Not a live resolver test.,doi.org
+omnidrones2024,literature / dataset record,https://ieeexplore.ieee.org/document/10409589/,bibliographic or deposit evidence,simulation software,ieeexplore.ieee.org
+omnidrones2024,DOI identifier,https://doi.org/10.1109/LRA.2024.3356168,identifier recorded,Not a live resolver test.,doi.org
+mujocodrones2026,literature / dataset record,https://arxiv.org/abs/2606.08039,bibliographic or deposit evidence,simulation software,arxiv.org
+mujocodrones2026,DOI identifier,https://doi.org/10.48550/arXiv.2606.08039,identifier recorded,Not a live resolver test.,doi.org
+aerialgym2025,literature / dataset record,https://arxiv.org/abs/2503.01471,bibliographic or deposit evidence,simulation software,arxiv.org
+aerialgym2025,DOI identifier,https://doi.org/10.48550/arXiv.2503.01471,identifier recorded,Not a live resolver test.,doi.org
+esarbench2026,literature / dataset record,https://arxiv.org/abs/2605.01371,bibliographic or deposit evidence,adjacent benchmark,arxiv.org
+esarbench2026,DOI identifier,https://doi.org/10.48550/arXiv.2605.01371,identifier recorded,Not a live resolver test.,doi.org
+osprey2024,literature / dataset record,https://dynamic.robots.ox.ac.uk/datasets/oxford-osprey/,bibliographic or deposit evidence,single-aircraft dataset,dynamic.robots.ox.ac.uk
+grapeslam2025,literature / dataset record,https://zenodo.org/records/14979685,bibliographic or deposit evidence,single-aircraft dataset,zenodo.org
+grapeslam2025,DOI identifier,https://doi.org/10.5281/zenodo.14979685,identifier recorded,Not a live resolver test.,doi.org
+pastel2025,literature / dataset record,https://zenodo.org/records/14796964,bibliographic or deposit evidence,single-aircraft dataset,zenodo.org
+pastel2025,DOI identifier,https://doi.org/10.5281/zenodo.14796964,identifier recorded,Not a live resolver test.,doi.org
+uavscenes2025,literature / dataset record,https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_UAVScenes_A_Multi-Modal_Dataset_for_UAVs_ICCV_2025_paper.pdf,bibliographic or deposit evidence,single-aircraft dataset,openaccess.thecvf.com
+airesq2025,literature / dataset record,https://datasetcatalog.nlm.nih.gov/dataset?q=0001989943,bibliographic or deposit evidence,adjacent SAR imagery,datasetcatalog.nlm.nih.gov
+airesq2025,DOI identifier,https://doi.org/10.5281/zenodo.17405074,identifier recorded,Not a live resolver test.,doi.org
+unicamp2026,literature / dataset record,https://doi.org/10.1016/j.isprsjprs.2025.10.026,bibliographic or deposit evidence,adjacent perception data,doi.org
+unicamp2026,DOI identifier,https://doi.org/10.1016/j.isprsjprs.2025.10.026,identifier recorded,Not a live resolver test.,doi.org
+idf2025,literature / dataset record,https://zenodo.org/records/16992976,bibliographic or deposit evidence,single-aircraft calibration data,zenodo.org
+idf2025,DOI identifier,https://doi.org/10.5281/zenodo.16992976,identifier recorded,Not a live resolver test.,doi.org
+msuav2025,literature / dataset record,https://zenodo.org/records/16743975,bibliographic or deposit evidence,curated sensing dataset,zenodo.org
+msuav2025,DOI identifier,https://doi.org/10.5281/zenodo.16743975,identifier recorded,Not a live resolver test.,doi.org
+msuavpaper2025,literature / dataset record,https://zenodo.org/records/19677071,bibliographic or deposit evidence,related documentation,zenodo.org
+msuavpaper2025,DOI identifier,https://doi.org/10.5281/zenodo.19677071,identifier recorded,Not a live resolver test.,doi.org
+bsbtrain2025,literature / dataset record,https://zenodo.org/records/15853476,bibliographic or deposit evidence,adjacent tracking training,zenodo.org
+bsbtrain2025,DOI identifier,https://doi.org/10.5281/zenodo.15853476,identifier recorded,Not a live resolver test.,doi.org
+bsbtest2025,literature / dataset record,https://zenodo.org/records/16299533,bibliographic or deposit evidence,adjacent tracking testing,zenodo.org
+bsbtest2025,DOI identifier,https://doi.org/10.5281/zenodo.16299533,identifier recorded,Not a live resolver test.,doi.org
+d2cp2026,literature / dataset record,https://ieeexplore.ieee.org/document/11618062/,bibliographic or deposit evidence,method-only,ieeexplore.ieee.org
+d2cp2026,DOI identifier,https://doi.org/10.1109/ICCA69928.2026.11618062,identifier recorded,Not a live resolver test.,doi.org
+replanning2024,literature / dataset record,https://doi.org/10.1002/rob.22342,bibliographic or deposit evidence,method-only,doi.org
+replanning2024,DOI identifier,https://doi.org/10.1002/rob.22342,identifier recorded,Not a live resolver test.,doi.org
+windcpp2025,literature / dataset record,https://doi.org/10.1016/j.cor.2024.106822,bibliographic or deposit evidence,method-only,doi.org
+windcpp2025,DOI identifier,https://doi.org/10.1016/j.cor.2024.106822,identifier recorded,Not a live resolver test.,doi.org
+dqncoverage2025,literature / dataset record,https://www.mdpi.com/2076-3417/15/20/11211,bibliographic or deposit evidence,method-only,www.mdpi.com
+dqncoverage2025,DOI identifier,https://doi.org/10.3390/app152011211,identifier recorded,Not a live resolver test.,doi.org
+fdsac2024,literature / dataset record,https://doi.org/10.1016/j.neucom.2024.127904,bibliographic or deposit evidence,method-only,doi.org
+fdsac2024,DOI identifier,https://doi.org/10.1016/j.neucom.2024.127904,identifier recorded,Not a live resolver test.,doi.org
+voronoiattention2024,literature / dataset record,https://www.mdpi.com/2076-3417/14/17/7844,bibliographic or deposit evidence,method-only,www.mdpi.com
+voronoiattention2024,DOI identifier,https://doi.org/10.3390/app14177844,identifier recorded,Not a live resolver test.,doi.org
+acopriority2026,literature / dataset record,https://link.springer.com/article/10.1007/s00500-025-11020-0,bibliographic or deposit evidence,method-only,link.springer.com
+acopriority2026,DOI identifier,https://doi.org/10.1007/s00500-025-11020-0,identifier recorded,Not a live resolver test.,doi.org
+rescuemappo2026,literature / dataset record,https://www.mdpi.com/2076-3417/16/12/6086,bibliographic or deposit evidence,method-only,www.mdpi.com
+rescuemappo2026,DOI identifier,https://doi.org/10.3390/app16126086,identifier recorded,Not a live resolver test.,doi.org
+agicoop2026,literature / dataset record,https://arxiv.org/abs/2612.06581,bibliographic or deposit evidence,watchlist,arxiv.org
+agicoop2026,DOI identifier,https://doi.org/10.48550/arXiv.2612.06581,identifier recorded,Not a live resolver test.,doi.org
+swarm4d2026,literature / dataset record,https://arxiv.org/abs/2606.31197,bibliographic or deposit evidence,watchlist,arxiv.org
+swarm4d2026,DOI identifier,https://doi.org/10.48550/arXiv.2606.31197,identifier recorded,Not a live resolver test.,doi.org
+caricreview2026,literature / dataset record,https://ieeexplore.ieee.org/abstract/document/11079769,bibliographic or deposit evidence,lineage/context,ieeexplore.ieee.org
+A01,primary reference,https://arxiv.org/abs/2409.02738,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",arxiv.org
+A01,code / executable scenarios,https://github.com/Robotics-STAR-Lab/SOAR,landing_retrieved,Planner and scenario examples; no separate sensor dataset counted.,github.com
+A01,project / catalog,https://sysu-star.github.io/SOAR,landing_retrieved,Planner and scenario examples; no separate sensor dataset counted.,sysu-star.github.io
+A02,primary reference,https://doi.org/10.5281/zenodo.16038089,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+A02,data / benchmark,https://zenodo.org/records/16038089,landing_retrieved,"ROI and planned waypoints, not measured trajectories.",zenodo.org
+A03,primary reference,https://www.mdpi.com/2504-446x/9/8/530,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",www.mdpi.com
+A03,code / executable scenarios,https://github.com/YunzeSong/Multi-UAVs-Task-Allocation-Algorithms,publisher_documented,Paper explicitly names implementation; direct repository retrieval unsuccessful.,github.com
+A04,primary reference,https://research-information.bris.ac.uk/en/publications/sarenv-an-open-source-dataset-and-benchmark-tool-for-informed-wil/,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",research-information.bris.ac.uk
+A04,data / benchmark,https://data.bris.ac.uk/data/en_GB/dataset/2k50yyk57qlrj27r4abckbrsfr,landing_retrieved,"2026 archive, primary 2025 paper; archive indexed by university.",data.bris.ac.uk
+A04,code / executable scenarios,https://github.com/namurproject/SAREnv,landing_retrieved,"2026 archive, primary 2025 paper; archive indexed by university.",github.com
+A04,project / catalog,https://research-information.bris.ac.uk/en/datasets/sarenv-v10/,landing_retrieved,"2026 archive, primary 2025 paper; archive indexed by university.",research-information.bris.ac.uk
+A05,primary reference,https://www.mdpi.com/2504-446x/10/1/58,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",www.mdpi.com
+A05,data / benchmark,https://doi.org/10.6084/m9.figshare.30787730,publisher_documented,Publisher names Figshare DOI; direct landing retrieval unsuccessful; extra scripts on request.,doi.org
+A06,primary reference,https://doi.org/10.48550/arXiv.2606.31073,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+A06,data / benchmark,https://github.com/zhangsheng93/MultiUAV-Plat,landing_retrieved,Preprint; benchmark via GitHub release assets.,github.com
+A06,code / executable scenarios,https://github.com/zhangsheng93/MultiUAV-Plat,landing_retrieved,Preprint; benchmark via GitHub release assets.,github.com
+A06,project / catalog,https://zhangsheng93.github.io/multiuavweb/,landing_retrieved,Preprint; benchmark via GitHub release assets.,zhangsheng93.github.io
+A07,primary reference,https://link.springer.com/article/10.1007/s10791-026-10675-z,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",link.springer.com
+A07,data / benchmark,https://github.com/Zhengzijie/POMDP-IPSO,landing_retrieved,"Public synthetic data and run results; operational coordinates, original simulator, checkpoints and field logs restricted.",github.com
+A07,code / executable scenarios,https://github.com/Zhengzijie/POMDP-IPSO,landing_retrieved,"Public synthetic data and run results; operational coordinates, original simulator, checkpoints and field logs restricted.",github.com
+A08,primary reference,https://doi.org/10.5281/zenodo.19737360,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+A08,data / benchmark,https://zenodo.org/records/19737360,landing_retrieved,"Simulated high-level coordination, not physical 500-UAV fleet.",zenodo.org
+A09,primary reference,https://doi.org/10.5281/zenodo.20643214,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+A09,data / benchmark,https://zenodo.org/records/20643214,primary_record_indexed,2026 v1; twelve outdoor runs; source training images not redistributed; separate field extension; indexed Zenodo record lists files.,zenodo.org
+B01,primary reference,https://papers.nips.cc/paper_files/paper/2024/hash/643ea9b3843bd8f525ad8801437a2022-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",papers.nips.cc
+B01,data / benchmark,https://huiyegit.github.io/UAV3D_Benchmark/,landing_retrieved,Project provides cloud-download links; archive contents not checked.,huiyegit.github.io
+B01,code / executable scenarios,https://github.com/huiyegit/UAV3D,landing_retrieved,Project provides cloud-download links; archive contents not checked.,github.com
+B01,project / catalog,https://huiyegit.github.io/UAV3D_Benchmark/,landing_retrieved,Project provides cloud-download links; archive contents not checked.,huiyegit.github.io
+B02,primary reference,https://doi.org/10.1145/3664647.3681151,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+B02,data / benchmark,https://github.com/fengtt42/U2UData,landing_retrieved,Data download instructions; predecessor of U2UData+.,github.com
+B02,code / executable scenarios,https://github.com/fengtt42/U2UData,landing_retrieved,Data download instructions; predecessor of U2UData+.,github.com
+B03,primary reference,https://www.nature.com/articles/s41597-025-06204-0,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",www.nature.com
+B03,data / benchmark,https://doi.org/10.6084/m9.figshare.28308887.v1,primary_record_indexed,NLM confirms Figshare deposit and license; direct DOI retrieval unsuccessful.,doi.org
+B03,project / catalog,https://datasetcatalog.nlm.nih.gov/dataset?q=0001204085,primary_record_indexed,NLM confirms Figshare deposit and license; direct DOI retrieval unsuccessful.,datasetcatalog.nlm.nih.gov
+B04,primary reference,https://papers.neurips.cc/paper_files/paper/2025/hash/910ac01a3e5c5e7e67d64f23c0e1a740-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",papers.neurips.cc
+B04,data / benchmark,https://github.com/AGC-Drive/AGC-Drive,landing_retrieved,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ.",github.com
+B04,code / executable scenarios,https://github.com/AGC-Drive/AGC-Drive,landing_retrieved,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ.",github.com
+B04,project / catalog,https://agc-drive.github.io/,landing_retrieved,"Final paper: 350 scenes, 80k LiDAR, 360k images; repository lists LiDAR-only download, PNG coming soon, radar processing. Preprint counts differ.",agc-drive.github.io
+B05,primary reference,https://doi.org/10.1609/aaai.v40i3.37158,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+B05,data / benchmark,https://huggingface.co/datasets/fengtt42/U2UData-2,landing_retrieved,"2026 final paper, 2025 preprint; extends U2UData. Code link not separately verified.",huggingface.co
+B05,project / catalog,https://fengtt42.github.io/U2UData-2/,landing_retrieved,"2026 final paper, 2025 preprint; extends U2UData. Code link not separately verified.",fengtt42.github.io
+B06,primary reference,https://arxiv.org/abs/2505.18727,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",arxiv.org
+B06,data / benchmark,https://huggingface.co/datasets/seanlxh123/FusionTrack,landing_retrieved,ECCV 2026; paper text via arXiv; count released annotated subset.,huggingface.co
+B06,code / executable scenarios,https://github.com/acs-coder/FusionTrack,landing_retrieved,ECCV 2026; paper text via arXiv; count released annotated subset.,github.com
+B07,primary reference,https://doi.org/10.1609/aaai.v40i2.37126,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+B07,data / benchmark,https://huggingface.co/datasets/EasonFan/AirCopBench/tree/main,landing_retrieved,Repository lists June 2026 correction. VQA is not coverage.,huggingface.co
+B07,code / executable scenarios,https://github.com/zhajirong/AirCopBench,landing_retrieved,Repository lists June 2026 correction. VQA is not coverage.,github.com
+B07,project / catalog,https://embodiedcity.github.io/AirCopBench/,landing_retrieved,Repository lists June 2026 correction. VQA is not coverage.,embodiedcity.github.io
+B08,primary reference,https://openaccess.thecvf.com/content/CVPR2026/papers/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.pdf,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",openaccess.thecvf.com
+B08,data / benchmark,https://github.com/VjiaLi/V2U4Real,landing_retrieved,README reports July 2026 links; archive completeness not tested.,github.com
+B08,code / executable scenarios,https://github.com/VjiaLi/V2U4Real,landing_retrieved,README reports July 2026 links; archive completeness not tested.,github.com
+B09,primary reference,https://dblp.org/rec/conf/aaai/WangCZZHYZHXW26,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",dblp.org
+B09,data / benchmark,https://huggingface.co/datasets/wjh-svm/Griffin,landing_retrieved,2025 v1 deposit and 2026 final AAAI publication; heterogeneous setting.,huggingface.co
+B09,code / executable scenarios,https://github.com/wang-jh18-SVM/Griffin,landing_retrieved,2025 v1 deposit and 2026 final AAAI publication; heterogeneous setting.,github.com
+C01,primary reference,https://doi.org/10.1038/s41597-025-04808-0,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+C01,data / benchmark,https://doi.org/10.6084/m9.figshare.28121846,landing_retrieved,Figshare landing resolves; prescribed formations and UWB measurements.,doi.org
+C02,primary reference,https://doi.org/10.3390/drones9020080,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+C02,data / benchmark,https://zenodo.org/records/14701641,primary_record_indexed,Indexed Zenodo record describes collaborative forest mapping; direct retrieval limited.,zenodo.org
+C03,primary reference,https://doi.org/10.1109/CNS66487.2025.11194990,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+C03,data / benchmark,https://zenodo.org/records/15336998,primary_record_indexed,Record indexed; direct open unsuccessful; network component only.,zenodo.org
+C04,primary reference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13552925/,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",pmc.ncbi.nlm.nih.gov
+C04,data / benchmark,https://doi.org/10.25452/figshare.plus.28386041.v1,landing_retrieved,NLM indexes 2025 deposit; final article and devkit confirm link.,doi.org
+C04,code / executable scenarios,https://github.com/decargroup/miluv,landing_retrieved,NLM indexes 2025 deposit; final article and devkit confirm link.,github.com
+C04,project / catalog,https://decargroup.github.io/miluv/,landing_retrieved,NLM indexes 2025 deposit; final article and devkit confirm link.,decargroup.github.io
+C05,primary reference,https://doi.org/10.1016/j.jag.2026.105387,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+C05,data / benchmark,https://github.com/Truck-runmarathon/CAS_MSRS_Dataset,landing_retrieved,GitHub data landing links Baidu Netdisk; not algorithm code release.,github.com
+C06,primary reference,https://doi.org/10.48550/arXiv.2606.22756,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+C06,data / benchmark,https://huggingface.co/datasets/GeorgiaTech/HERCULES,landing_retrieved,Preprint; active mixed aerial-ground simulator and generated benchmark.,huggingface.co
+C06,code / executable scenarios,https://github.com/lunarlab-gatech/HERCULES,landing_retrieved,Preprint; active mixed aerial-ground simulator and generated benchmark.,github.com
+C06,project / catalog,https://lunarlab-gatech.github.io/HERCULES-website,landing_retrieved,Preprint; active mixed aerial-ground simulator and generated benchmark.,lunarlab-gatech.github.io
+C07,primary reference,https://doi.org/10.5281/zenodo.19373220,bibliographic / primary documentation,"Primary article, preprint, DOI, or repository record.",doi.org
+C07,data / benchmark,https://zenodo.org/records/19373220,landing_retrieved,Version 2 network traces; mission coupling needed.,zenodo.org
+sun2026,literature reference,https://doi.org/10.7641/CTA.2024.40006,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+rahman2025,literature reference,https://doi.org/10.3390/drones9040263,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+li2026survey,literature reference,https://doi.org/10.3390/drones10010011,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+ghauri2024,literature reference,https://doi.org/10.3390/jsan13050047,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+alqefari2025,literature reference,https://doi.org/10.3390/drones9010075,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+zhang2026survey,literature reference,https://doi.org/10.1016/j.jiixd.2026.08.005,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+ejaz2026,literature reference,https://doi.org/10.1016/j.vehcom.2026.101043,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+guven2024,literature reference,https://doi.org/10.1016/j.adhoc.2024.103520,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+kumari2025,literature reference,https://doi.org/10.1016/j.adhoc.2025.103966,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+soar2024,literature reference,https://arxiv.org/abs/2409.02738,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,arxiv.org
+uav3d2024,literature reference,https://papers.nips.cc/paper_files/paper/2024/hash/643ea9b3843bd8f525ad8801437a2022-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,papers.nips.cc
+u2udata2024,literature reference,https://doi.org/10.1145/3664647.3681151,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+song2025alloc,literature reference,https://www.mdpi.com/2504-446x/9/8/530,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,www.mdpi.com
+sarenv2025paper,literature reference,https://research-information.bris.ac.uk/en/publications/sarenv-an-open-source-dataset-and-benchmark-tool-for-informed-wil/,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,research-information.bris.ac.uk
+m3ot2025,literature reference,https://www.nature.com/articles/s41597-025-06204-0,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,www.nature.com
+taher2026,literature reference,https://www.mdpi.com/2504-446x/10/1/58,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,www.mdpi.com
+u2uplus2026,literature reference,https://doi.org/10.1609/aaai.v40i3.37158,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+multiuavplat2026,literature reference,https://doi.org/10.48550/arXiv.2606.31073,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+miluvdata2025,literature reference,https://doi.org/10.25452/figshare.plus.28386041.v1,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+miluv2026,literature reference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13552925/,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,pmc.ncbi.nlm.nih.gov
+roi2025,literature reference,https://doi.org/10.5281/zenodo.16038089,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+sarenv2026,literature reference,https://doi.org/10.5523/bris.2k50yyk57qlrj27r4abckbrsfr,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+zheng2026,literature reference,https://link.springer.com/article/10.1007/s10791-026-10675-z,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,link.springer.com
+swarmsteward2026,literature reference,https://doi.org/10.5281/zenodo.19737360,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+salinas2025,literature reference,https://doi.org/10.1109/ICAR65334.2025.11338748,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+shang2025,literature reference,https://doi.org/10.1016/j.phycom.2025.102898,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+cao2025,literature reference,https://doi.org/10.1093/jcde/qwaf031,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+agc2025,literature reference,https://papers.neurips.cc/paper_files/paper/2025/hash/910ac01a3e5c5e7e67d64f23c0e1a740-Abstract-Datasets_and_Benchmarks_Track.html,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,papers.neurips.cc
+fusiontrack2026,literature reference,https://arxiv.org/abs/2505.18727,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,arxiv.org
+aircop2026,literature reference,https://doi.org/10.1609/aaai.v40i2.37126,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+v2u2026,literature reference,https://openaccess.thecvf.com/content/CVPR2026/papers/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.pdf,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,openaccess.thecvf.com
+uwbcluster2025,literature reference,https://doi.org/10.1038/s41597-025-04808-0,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+forestry2025,literature reference,https://doi.org/10.3390/drones9020080,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+forestrydata2025,literature reference,https://doi.org/10.5281/zenodo.14701641,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+uavids2025,literature reference,https://doi.org/10.1109/CNS66487.2025.11194990,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+msrs2026,literature reference,https://doi.org/10.1016/j.jag.2026.105387,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+hercules2026,literature reference,https://doi.org/10.48550/arXiv.2606.22756,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+herculesdata2026,literature reference,https://huggingface.co/datasets/GeorgiaTech/HERCULES,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,huggingface.co
+fanet2026,literature reference,https://doi.org/10.5281/zenodo.19373220,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+fanetpaper2026,literature reference,https://doi.org/10.5455/jjcit.71-1769200515,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+chen2025,literature reference,https://doi.org/10.1109/JSEN.2025.3580995,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+yuan2026,literature reference,https://doi.org/10.1016/j.ins.2026.123660,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+swarmfield2026,literature reference,https://doi.org/10.5281/zenodo.20643214,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,doi.org
+griffin2026,literature reference,https://dblp.org/rec/conf/aaai/WangCZZHYZHXW26,bibliographic / primary documentation,DOI or known source URL; not individual HTTP status test.,dblp.org
+S01,candidate data/project,https://doi.org/10.6084/m9.figshare.35289340.v1,screening only,pending,doi.org
+S01,candidate documentation,https://benchmark-radar.org/records/datacite/10.6084/m9.figshare.35289340.v1/,screening only,pending,benchmark-radar.org
+S02,candidate data/project,https://huggingface.co/datasets/liuzh594/CoSwarm,screening only,pending,huggingface.co
+S02,candidate documentation,https://github.com/BUAA-LAINS-LAB/BTS,screening only,pending,github.com
+S03,candidate data/project,https://purr.purdue.edu/projects/cooperativepercep,screening only,pending,purr.purdue.edu
+S03,candidate documentation,https://arxiv.org/abs/2612.06581,screening only,pending,arxiv.org
+S04,candidate documentation,https://doi.org/10.1016/j.cja.2025.103558,screening only,pending,doi.org
+S05,candidate data/project,https://ntu-aris.github.io/caric,screening only,excluded,ntu-aris.github.io
+S05,candidate documentation,https://ieeexplore.ieee.org/abstract/document/11079769,screening only,excluded,ieeexplore.ieee.org
+S06,candidate data/project,https://siheng-chen.github.io/dataset/coperception-uav/,screening only,excluded,siheng-chen.github.io
+S07,candidate data/project,https://github.com/sijieaaa/UAVScenes,screening only,excluded,github.com
+S08,candidate data/project,https://pengyu-team.github.io/S3E/,screening only,excluded,pengyu-team.github.io
+S09,candidate data/project,https://zenodo.org/records/14796964,screening only,excluded,zenodo.org
+S10,candidate data/project,https://github.com/reso1/LS-MCPP,screening only,excluded,github.com
+S11,candidate data/project,https://purr.purdue.edu/projects/cooperativepercep,screening only,watchlist,purr.purdue.edu
+S11,candidate documentation,https://arxiv.org/abs/2612.06581,screening only,watchlist,arxiv.org
+S12,candidate documentation,https://arxiv.org/abs/2606.31197,screening only,watchlist,arxiv.org
+S13,candidate data/project,https://ntu-aris.github.io/caric,screening only,legacy_context,ntu-aris.github.io
+S13,candidate documentation,https://ieeexplore.ieee.org/abstract/document/11079769,screening only,legacy_context,ieeexplore.ieee.org
+S14,candidate data/project,https://github.com/sijieaaa/UAVScenes,screening only,adjacent_only,github.com
+S14,candidate documentation,https://github.com/sijieaaa/UAVScenes,screening only,adjacent_only,github.com
+S15,candidate data/project,https://zenodo.org/records/14796964,screening only,adjacent_only,zenodo.org
+S15,candidate documentation,https://zenodo.org/records/14796964,screening only,adjacent_only,zenodo.org
+S16,candidate data/project,https://github.com/btx0424/OmniDrones,screening only,adjacent_only,github.com
+S16,candidate documentation,https://ieeexplore.ieee.org/document/10409589/,screening only,adjacent_only,ieeexplore.ieee.org
+S17,candidate data/project,https://zenodo.org/records/15853476,screening only,merged_family,zenodo.org
+S17,candidate documentation,https://zenodo.org/records/16299533,screening only,merged_family,zenodo.org
+S18,candidate data/project,https://zenodo.org/records/20369732,screening only,merged_family,zenodo.org
+S18,candidate documentation,https://zenodo.org/records/19999071,screening only,merged_family,zenodo.org
+S19,candidate data/project,https://zenodo.org/records/16743975,screening only,merged_family,zenodo.org
+S19,candidate documentation,https://zenodo.org/records/19677071,screening only,merged_family,zenodo.org
+S20,candidate data/project,https://zenodo.org/records/14979685,screening only,merged_family,zenodo.org
+S20,candidate documentation,https://zenodo.org/records/14658376,screening only,merged_family,zenodo.org
+S21,candidate data/project,https://github.com/amirhebeish/multi-uav-formation-flight,screening only,excluded,github.com
+S21,candidate documentation,https://github.com/amirhebeish/multi-uav-formation-flight,screening only,excluded,github.com
+S22,candidate data/project,https://github.com/savvas-ap/mCPP-optimized-DARP,screening only,excluded,github.com
+S22,candidate documentation,https://github.com/savvas-ap/mCPP-optimized-DARP,screening only,excluded,github.com
+A10,scale evidence,https://zenodo.org/records/13866483,source-reported quantity,mUDAI dataset v1 compressed archive,zenodo.org
+A11,scale evidence,https://zenodo.org/records/23243295,source-reported quantity,Real inspection testbed,zenodo.org
+A15,scale evidence,https://shadow.merl.com/research/downloads/ros2_caric,source-reported quantity,Inspection evaluation described by MERL,shadow.merl.com
+C08,scale evidence,https://zenodo.org/records/20378479,source-reported quantity,Real forest deployment,zenodo.org
+C09,scale evidence,https://zenodo.org/records/13768604,source-reported quantity,Indoor F450 measurements,zenodo.org
+C11,scale evidence,https://zenodo.org/records/20369732,source-reported quantity,"FANET simulation artifact ZIP, not all related files",zenodo.org
+D01,scale evidence,https://zenodo.org/records/22784576,source-reported quantity,Vessel-drone collaborative routing benchmark,zenodo.org
+D02,scale evidence,https://data.mendeley.com/datasets/ygxgwrfmvp/1,source-reported quantity,MDRP.rar archive,data.mendeley.com
+D03,scale evidence,https://data.mendeley.com/datasets/2przkb88h2/1,source-reported quantity,Small-instance archive,data.mendeley.com
+E01,scale evidence,https://ieeexplore.ieee.org/document/10409589/,source-reported quantity,Published platform capability,ieeexplore.ieee.org
+E02,scale evidence,https://github.com/tau-intelligence/MuJoCo-drones-gym,source-reported quantity,Repository describes seven task environments,github.com
+E04,scale evidence,https://arxiv.org/abs/2605.01371,source-reported quantity,"Individual-UAV rescue tasks, paper-reported",arxiv.org
+E05,scale evidence,https://dynamic.robots.ox.ac.uk/datasets/oxford-osprey/,source-reported quantity,Single aircraft multi-session surveys,dynamic.robots.ox.ac.uk
+E06,scale evidence,https://zenodo.org/records/14979685,source-reported quantity,Individual RGB flights,zenodo.org
+E07,scale evidence,https://zenodo.org/records/14796964,source-reported quantity,Three sensors on one robot,zenodo.org
+E09,scale evidence,https://datasetcatalog.nlm.nih.gov/dataset?q=0001989943,source-reported quantity,NLM-indexed AIResQ benchmark,datasetcatalog.nlm.nih.gov
+E10,scale evidence,https://www.sciencedirect.com/science/article/pii/S0924271625004149,source-reported quantity,Dataset images; paper reported,www.sciencedirect.com
+E11,scale evidence,https://zenodo.org/records/16992976,source-reported quantity,Sequential fixed-wing telemetry runs,zenodo.org
+E12,scale evidence,https://zenodo.org/records/16743975,source-reported quantity,Curated image count; may share original sources,zenodo.org
+E13,scale evidence,https://zenodo.org/records/15853476,source-reported quantity,Publicly released source videos curated for training,zenodo.org
+C10,scale evidence,https://zenodo.org/records/13692267,source-reported quantity,Listed multi-part network simulation files,zenodo.org
+soar2024,reported outcome,https://arxiv.org/abs/2409.02738,source-reported comparison,Four UAVs; two simulated reconstruction scenes,arxiv.org
+m3ot2025,reported outcome,https://www.nature.com/articles/s41597-025-06204-0,source-reported comparison,ByteTrack; validation data from two UAVs,www.nature.com
+taher2026,reported outcome,https://www.mdpi.com/2504-446x/10/1/58,source-reported comparison,Nine simulated navigation cases; nine UAVs,www.mdpi.com
+multiuavplat2026,reported outcome,https://doi.org/10.48550/arXiv.2606.31073,source-reported comparison,"75 sessions; 1,500 tasks",doi.org
+zheng2026,reported outcome,https://link.springer.com/article/10.1007/s10791-026-10675-z,source-reported comparison,Reconstructed scheduling and controller benchmark,link.springer.com
+msrs2026,reported outcome,https://doi.org/10.1016/j.jag.2026.105387,source-reported comparison,Four real-world mapping datasets,doi.org
+aircop2026,reported outcome,https://doi.org/10.1609/aaai.v40i2.37126,source-reported comparison,40 multimodal language models,doi.org
+ucdnet2024,reported outcome,https://ieeexplore.ieee.org/document/10802930/,source-reported comparison,"AeroCollab3D and CoPerception-UAVs, respective detection experiments",ieeexplore.ieee.org
+rescuemappo2026,reported outcome,https://www.mdpi.com/2076-3417/16/12/6086,source-reported comparison,"Simulated emergency-rescue mission, Grid Search comparison",www.mdpi.com
